@@ -1,0 +1,1589 @@
+{
+  "meta": {
+    "rule": "One manifest; components never hard-code pictures. Replace files to rebrand. Do not copy or hotlink ghorerbazar.com photos, logo, banners or copy.",
+    "base_path": "images/"
+  },
+  "slots": {
+    "logo": {
+      "path": "brand/logo.png",
+      "ratio": "~140px wide, transparent PNG/SVG",
+      "where": "Header, footer"
+    },
+    "logo_footer": {
+      "path": "brand/logo-footer.png",
+      "ratio": "~140px wide, transparent",
+      "where": "Footer"
+    },
+    "favicon": {
+      "path": "brand/favicon.png",
+      "ratio": "512x512",
+      "where": "Browser"
+    },
+    "hero_slides": [
+      {
+        "path": "banners/hero-1.jpg",
+        "ratio": "wide ~21:9, 1600x686 suggested, Bengali campaign creative",
+        "where": "Homepage hero"
+      },
+      {
+        "path": "banners/hero-2.jpg",
+        "ratio": "wide ~21:9, 1600x686 suggested, Bengali campaign creative",
+        "where": "Homepage hero"
+      },
+      {
+        "path": "banners/hero-3.jpg",
+        "ratio": "wide ~21:9, 1600x686 suggested, Bengali campaign creative",
+        "where": "Homepage hero"
+      },
+      {
+        "path": "banners/hero-4.jpg",
+        "ratio": "wide ~21:9, 1600x686 suggested, Bengali campaign creative",
+        "where": "Homepage hero"
+      },
+      {
+        "path": "banners/hero-5.jpg",
+        "ratio": "wide ~21:9, 1600x686 suggested, Bengali campaign creative",
+        "where": "Homepage hero"
+      }
+    ],
+    "hero_side_preorder": {
+      "path": "banners/hero-side-preorder.jpg",
+      "ratio": "portrait-ish ~4:5",
+      "where": "Homepage hero row"
+    },
+    "home_full_width": {
+      "path": "banners/home-full-width.jpg",
+      "ratio": "wide ~32:9",
+      "where": "Homepage"
+    },
+    "brands_banner": {
+      "path": "banners/all-brands.jpg",
+      "ratio": "wide",
+      "where": "/all-brands"
+    },
+    "category_tiles": [
+      {
+        "category": "honey",
+        "path": "categories/honey.jpg",
+        "ratio": "1:1, circle crop, 600x600",
+        "where": "Featured Categories"
+      },
+      {
+        "category": "oil-ghee",
+        "path": "categories/oil-ghee.jpg",
+        "ratio": "1:1, circle crop, 600x600",
+        "where": "Featured Categories"
+      },
+      {
+        "category": "gurr",
+        "path": "categories/gurr.jpg",
+        "ratio": "1:1, circle crop, 600x600",
+        "where": "Featured Categories"
+      },
+      {
+        "category": "dates",
+        "path": "categories/dates.jpg",
+        "ratio": "1:1, circle crop, 600x600",
+        "where": "Featured Categories"
+      },
+      {
+        "category": "spices",
+        "path": "categories/spices.jpg",
+        "ratio": "1:1, circle crop, 600x600",
+        "where": "Featured Categories"
+      },
+      {
+        "category": "nuts-seeds",
+        "path": "categories/nuts-seeds.jpg",
+        "ratio": "1:1, circle crop, 600x600",
+        "where": "Featured Categories"
+      },
+      {
+        "category": "beverage",
+        "path": "categories/beverage.jpg",
+        "ratio": "1:1, circle crop, 600x600",
+        "where": "Featured Categories"
+      },
+      {
+        "category": "rice",
+        "path": "categories/rice.jpg",
+        "ratio": "1:1, circle crop, 600x600",
+        "where": "Featured Categories"
+      },
+      {
+        "category": "flours-lentils",
+        "path": "categories/flours-lentils.jpg",
+        "ratio": "1:1, circle crop, 600x600",
+        "where": "Featured Categories"
+      },
+      {
+        "category": "organic-certified",
+        "path": "categories/organic-certified.jpg",
+        "ratio": "1:1, circle crop, 600x600",
+        "where": "Featured Categories"
+      },
+      {
+        "category": "functional-food",
+        "path": "categories/functional-food.jpg",
+        "ratio": "1:1, circle crop, 600x600",
+        "where": "Featured Categories"
+      }
+    ],
+    "category_images": [
+      {
+        "category": "offer-zone",
+        "path": "categories/offer-zone.jpg",
+        "ratio": "1:1"
+      },
+      {
+        "category": "honey",
+        "path": "categories/honey.jpg",
+        "ratio": "1:1"
+      },
+      {
+        "category": "oil-ghee",
+        "path": "categories/oil-ghee.jpg",
+        "ratio": "1:1"
+      },
+      {
+        "category": "gurr",
+        "path": "categories/gurr.jpg",
+        "ratio": "1:1"
+      },
+      {
+        "category": "dates",
+        "path": "categories/dates.jpg",
+        "ratio": "1:1"
+      },
+      {
+        "category": "spices",
+        "path": "categories/spices.jpg",
+        "ratio": "1:1"
+      },
+      {
+        "category": "nuts-seeds",
+        "path": "categories/nuts-seeds.jpg",
+        "ratio": "1:1"
+      },
+      {
+        "category": "beverage",
+        "path": "categories/beverage.jpg",
+        "ratio": "1:1"
+      },
+      {
+        "category": "rice",
+        "path": "categories/rice.jpg",
+        "ratio": "1:1"
+      },
+      {
+        "category": "flours-lentils",
+        "path": "categories/flours-lentils.jpg",
+        "ratio": "1:1"
+      },
+      {
+        "category": "organic-certified",
+        "path": "categories/organic-certified.jpg",
+        "ratio": "1:1"
+      },
+      {
+        "category": "pickle",
+        "path": "categories/pickle.jpg",
+        "ratio": "1:1"
+      },
+      {
+        "category": "functional-food",
+        "path": "categories/functional-food.jpg",
+        "ratio": "1:1"
+      }
+    ],
+    "products": [
+      {
+        "slug": "black-seed-honey-250g",
+        "primary": "products/black-seed-honey-250g.jpg",
+        "gallery": [
+          "products/black-seed-honey-250g.jpg",
+          "products/black-seed-honey-250g-2.jpg",
+          "products/black-seed-honey-250g-3.jpg",
+          "products/black-seed-honey-250g-4.jpg",
+          "products/black-seed-honey-250g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "black-seed-honey-500g",
+        "primary": "products/black-seed-honey-500g.jpg",
+        "gallery": [
+          "products/black-seed-honey-500g.jpg",
+          "products/black-seed-honey-500g-2.jpg",
+          "products/black-seed-honey-500g-3.jpg",
+          "products/black-seed-honey-500g-4.jpg",
+          "products/black-seed-honey-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "black-seed-honey-1kg",
+        "primary": "products/black-seed-honey-1kg.jpg",
+        "gallery": [
+          "products/black-seed-honey-1kg.jpg",
+          "products/black-seed-honey-1kg-2.jpg",
+          "products/black-seed-honey-1kg-3.jpg",
+          "products/black-seed-honey-1kg-4.jpg",
+          "products/black-seed-honey-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "sundarban-wild-honey-500g",
+        "primary": "products/sundarban-wild-honey-500g.jpg",
+        "gallery": [
+          "products/sundarban-wild-honey-500g.jpg",
+          "products/sundarban-wild-honey-500g-2.jpg",
+          "products/sundarban-wild-honey-500g-3.jpg",
+          "products/sundarban-wild-honey-500g-4.jpg",
+          "products/sundarban-wild-honey-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "sundarban-wild-honey-1kg",
+        "primary": "products/sundarban-wild-honey-1kg.jpg",
+        "gallery": [
+          "products/sundarban-wild-honey-1kg.jpg",
+          "products/sundarban-wild-honey-1kg-2.jpg",
+          "products/sundarban-wild-honey-1kg-3.jpg",
+          "products/sundarban-wild-honey-1kg-4.jpg",
+          "products/sundarban-wild-honey-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "lychee-flower-honey-500g",
+        "primary": "products/lychee-flower-honey-500g.jpg",
+        "gallery": [
+          "products/lychee-flower-honey-500g.jpg",
+          "products/lychee-flower-honey-500g-2.jpg",
+          "products/lychee-flower-honey-500g-3.jpg",
+          "products/lychee-flower-honey-500g-4.jpg",
+          "products/lychee-flower-honey-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "lychee-flower-honey-1kg",
+        "primary": "products/lychee-flower-honey-1kg.jpg",
+        "gallery": [
+          "products/lychee-flower-honey-1kg.jpg",
+          "products/lychee-flower-honey-1kg-2.jpg",
+          "products/lychee-flower-honey-1kg-3.jpg",
+          "products/lychee-flower-honey-1kg-4.jpg",
+          "products/lychee-flower-honey-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "sidr-honey-250g",
+        "primary": "products/sidr-honey-250g.jpg",
+        "gallery": [
+          "products/sidr-honey-250g.jpg",
+          "products/sidr-honey-250g-2.jpg",
+          "products/sidr-honey-250g-3.jpg",
+          "products/sidr-honey-250g-4.jpg",
+          "products/sidr-honey-250g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "sidr-honey-500g",
+        "primary": "products/sidr-honey-500g.jpg",
+        "gallery": [
+          "products/sidr-honey-500g.jpg",
+          "products/sidr-honey-500g-2.jpg",
+          "products/sidr-honey-500g-3.jpg",
+          "products/sidr-honey-500g-4.jpg",
+          "products/sidr-honey-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "raw-honeycomb-500g",
+        "primary": "products/raw-honeycomb-500g.jpg",
+        "gallery": [
+          "products/raw-honeycomb-500g.jpg",
+          "products/raw-honeycomb-500g-2.jpg",
+          "products/raw-honeycomb-500g-3.jpg",
+          "products/raw-honeycomb-500g-4.jpg",
+          "products/raw-honeycomb-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "honey-sachet-box-20-pcs",
+        "primary": "products/honey-sachet-box-20-pcs.jpg",
+        "gallery": [
+          "products/honey-sachet-box-20-pcs.jpg",
+          "products/honey-sachet-box-20-pcs-2.jpg",
+          "products/honey-sachet-box-20-pcs-3.jpg",
+          "products/honey-sachet-box-20-pcs-4.jpg",
+          "products/honey-sachet-box-20-pcs-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "crystal-honey-500g",
+        "primary": "products/crystal-honey-500g.jpg",
+        "gallery": [
+          "products/crystal-honey-500g.jpg",
+          "products/crystal-honey-500g-2.jpg",
+          "products/crystal-honey-500g-3.jpg",
+          "products/crystal-honey-500g-4.jpg",
+          "products/crystal-honey-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "african-organic-honey-500g",
+        "primary": "products/african-organic-honey-500g.jpg",
+        "gallery": [
+          "products/african-organic-honey-500g.jpg",
+          "products/african-organic-honey-500g-2.jpg",
+          "products/african-organic-honey-500g-3.jpg",
+          "products/african-organic-honey-500g-4.jpg",
+          "products/african-organic-honey-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "cold-pressed-mustard-oil-500ml",
+        "primary": "products/cold-pressed-mustard-oil-500ml.jpg",
+        "gallery": [
+          "products/cold-pressed-mustard-oil-500ml.jpg",
+          "products/cold-pressed-mustard-oil-500ml-2.jpg",
+          "products/cold-pressed-mustard-oil-500ml-3.jpg",
+          "products/cold-pressed-mustard-oil-500ml-4.jpg",
+          "products/cold-pressed-mustard-oil-500ml-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "cold-pressed-mustard-oil-1l",
+        "primary": "products/cold-pressed-mustard-oil-1l.jpg",
+        "gallery": [
+          "products/cold-pressed-mustard-oil-1l.jpg",
+          "products/cold-pressed-mustard-oil-1l-2.jpg",
+          "products/cold-pressed-mustard-oil-1l-3.jpg",
+          "products/cold-pressed-mustard-oil-1l-4.jpg",
+          "products/cold-pressed-mustard-oil-1l-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "cold-pressed-mustard-oil-5l",
+        "primary": "products/cold-pressed-mustard-oil-5l.jpg",
+        "gallery": [
+          "products/cold-pressed-mustard-oil-5l.jpg",
+          "products/cold-pressed-mustard-oil-5l-2.jpg",
+          "products/cold-pressed-mustard-oil-5l-3.jpg",
+          "products/cold-pressed-mustard-oil-5l-4.jpg",
+          "products/cold-pressed-mustard-oil-5l-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "gawa-ghee-500g",
+        "primary": "products/gawa-ghee-500g.jpg",
+        "gallery": [
+          "products/gawa-ghee-500g.jpg",
+          "products/gawa-ghee-500g-2.jpg",
+          "products/gawa-ghee-500g-3.jpg",
+          "products/gawa-ghee-500g-4.jpg",
+          "products/gawa-ghee-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "gawa-ghee-1kg",
+        "primary": "products/gawa-ghee-1kg.jpg",
+        "gallery": [
+          "products/gawa-ghee-1kg.jpg",
+          "products/gawa-ghee-1kg-2.jpg",
+          "products/gawa-ghee-1kg-3.jpg",
+          "products/gawa-ghee-1kg-4.jpg",
+          "products/gawa-ghee-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "virgin-coconut-oil-500ml",
+        "primary": "products/virgin-coconut-oil-500ml.jpg",
+        "gallery": [
+          "products/virgin-coconut-oil-500ml.jpg",
+          "products/virgin-coconut-oil-500ml-2.jpg",
+          "products/virgin-coconut-oil-500ml-3.jpg",
+          "products/virgin-coconut-oil-500ml-4.jpg",
+          "products/virgin-coconut-oil-500ml-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "virgin-coconut-oil-1l",
+        "primary": "products/virgin-coconut-oil-1l.jpg",
+        "gallery": [
+          "products/virgin-coconut-oil-1l.jpg",
+          "products/virgin-coconut-oil-1l-2.jpg",
+          "products/virgin-coconut-oil-1l-3.jpg",
+          "products/virgin-coconut-oil-1l-4.jpg",
+          "products/virgin-coconut-oil-1l-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "extra-virgin-olive-oil-500ml",
+        "primary": "products/extra-virgin-olive-oil-500ml.jpg",
+        "gallery": [
+          "products/extra-virgin-olive-oil-500ml.jpg",
+          "products/extra-virgin-olive-oil-500ml-2.jpg",
+          "products/extra-virgin-olive-oil-500ml-3.jpg",
+          "products/extra-virgin-olive-oil-500ml-4.jpg",
+          "products/extra-virgin-olive-oil-500ml-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "extra-virgin-olive-oil-1l",
+        "primary": "products/extra-virgin-olive-oil-1l.jpg",
+        "gallery": [
+          "products/extra-virgin-olive-oil-1l.jpg",
+          "products/extra-virgin-olive-oil-1l-2.jpg",
+          "products/extra-virgin-olive-oil-1l-3.jpg",
+          "products/extra-virgin-olive-oil-1l-4.jpg",
+          "products/extra-virgin-olive-oil-1l-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "black-cumin-seed-oil-100ml",
+        "primary": "products/black-cumin-seed-oil-100ml.jpg",
+        "gallery": [
+          "products/black-cumin-seed-oil-100ml.jpg",
+          "products/black-cumin-seed-oil-100ml-2.jpg",
+          "products/black-cumin-seed-oil-100ml-3.jpg",
+          "products/black-cumin-seed-oil-100ml-4.jpg",
+          "products/black-cumin-seed-oil-100ml-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "black-cumin-seed-oil-250ml",
+        "primary": "products/black-cumin-seed-oil-250ml.jpg",
+        "gallery": [
+          "products/black-cumin-seed-oil-250ml.jpg",
+          "products/black-cumin-seed-oil-250ml-2.jpg",
+          "products/black-cumin-seed-oil-250ml-3.jpg",
+          "products/black-cumin-seed-oil-250ml-4.jpg",
+          "products/black-cumin-seed-oil-250ml-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "sunflower-cooking-oil-2l",
+        "primary": "products/sunflower-cooking-oil-2l.jpg",
+        "gallery": [
+          "products/sunflower-cooking-oil-2l.jpg",
+          "products/sunflower-cooking-oil-2l-2.jpg",
+          "products/sunflower-cooking-oil-2l-3.jpg",
+          "products/sunflower-cooking-oil-2l-4.jpg",
+          "products/sunflower-cooking-oil-2l-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "sunflower-cooking-oil-5l",
+        "primary": "products/sunflower-cooking-oil-5l.jpg",
+        "gallery": [
+          "products/sunflower-cooking-oil-5l.jpg",
+          "products/sunflower-cooking-oil-5l-2.jpg",
+          "products/sunflower-cooking-oil-5l-3.jpg",
+          "products/sunflower-cooking-oil-5l-4.jpg",
+          "products/sunflower-cooking-oil-5l-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "jhola-gurr-500g",
+        "primary": "products/jhola-gurr-500g.jpg",
+        "gallery": [
+          "products/jhola-gurr-500g.jpg",
+          "products/jhola-gurr-500g-2.jpg",
+          "products/jhola-gurr-500g-3.jpg",
+          "products/jhola-gurr-500g-4.jpg",
+          "products/jhola-gurr-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "jhola-gurr-1kg",
+        "primary": "products/jhola-gurr-1kg.jpg",
+        "gallery": [
+          "products/jhola-gurr-1kg.jpg",
+          "products/jhola-gurr-1kg-2.jpg",
+          "products/jhola-gurr-1kg-3.jpg",
+          "products/jhola-gurr-1kg-4.jpg",
+          "products/jhola-gurr-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "jhola-gurr-2kg",
+        "primary": "products/jhola-gurr-2kg.jpg",
+        "gallery": [
+          "products/jhola-gurr-2kg.jpg",
+          "products/jhola-gurr-2kg-2.jpg",
+          "products/jhola-gurr-2kg-3.jpg",
+          "products/jhola-gurr-2kg-4.jpg",
+          "products/jhola-gurr-2kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "danadar-gurr-1kg",
+        "primary": "products/danadar-gurr-1kg.jpg",
+        "gallery": [
+          "products/danadar-gurr-1kg.jpg",
+          "products/danadar-gurr-1kg-2.jpg",
+          "products/danadar-gurr-1kg-3.jpg",
+          "products/danadar-gurr-1kg-4.jpg",
+          "products/danadar-gurr-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "danadar-gurr-2kg",
+        "primary": "products/danadar-gurr-2kg.jpg",
+        "gallery": [
+          "products/danadar-gurr-2kg.jpg",
+          "products/danadar-gurr-2kg-2.jpg",
+          "products/danadar-gurr-2kg-3.jpg",
+          "products/danadar-gurr-2kg-4.jpg",
+          "products/danadar-gurr-2kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "patali-gurr-1kg",
+        "primary": "products/patali-gurr-1kg.jpg",
+        "gallery": [
+          "products/patali-gurr-1kg.jpg",
+          "products/patali-gurr-1kg-2.jpg",
+          "products/patali-gurr-1kg-3.jpg",
+          "products/patali-gurr-1kg-4.jpg",
+          "products/patali-gurr-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "coconut-gurr-500g",
+        "primary": "products/coconut-gurr-500g.jpg",
+        "gallery": [
+          "products/coconut-gurr-500g.jpg",
+          "products/coconut-gurr-500g-2.jpg",
+          "products/coconut-gurr-500g-3.jpg",
+          "products/coconut-gurr-500g-4.jpg",
+          "products/coconut-gurr-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "ajwa-dates-500g",
+        "primary": "products/ajwa-dates-500g.jpg",
+        "gallery": [
+          "products/ajwa-dates-500g.jpg",
+          "products/ajwa-dates-500g-2.jpg",
+          "products/ajwa-dates-500g-3.jpg",
+          "products/ajwa-dates-500g-4.jpg",
+          "products/ajwa-dates-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "ajwa-dates-1kg",
+        "primary": "products/ajwa-dates-1kg.jpg",
+        "gallery": [
+          "products/ajwa-dates-1kg.jpg",
+          "products/ajwa-dates-1kg-2.jpg",
+          "products/ajwa-dates-1kg-3.jpg",
+          "products/ajwa-dates-1kg-4.jpg",
+          "products/ajwa-dates-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "medjool-dates-500g",
+        "primary": "products/medjool-dates-500g.jpg",
+        "gallery": [
+          "products/medjool-dates-500g.jpg",
+          "products/medjool-dates-500g-2.jpg",
+          "products/medjool-dates-500g-3.jpg",
+          "products/medjool-dates-500g-4.jpg",
+          "products/medjool-dates-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "medjool-dates-1kg",
+        "primary": "products/medjool-dates-1kg.jpg",
+        "gallery": [
+          "products/medjool-dates-1kg.jpg",
+          "products/medjool-dates-1kg-2.jpg",
+          "products/medjool-dates-1kg-3.jpg",
+          "products/medjool-dates-1kg-4.jpg",
+          "products/medjool-dates-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "mabroom-dates-500g",
+        "primary": "products/mabroom-dates-500g.jpg",
+        "gallery": [
+          "products/mabroom-dates-500g.jpg",
+          "products/mabroom-dates-500g-2.jpg",
+          "products/mabroom-dates-500g-3.jpg",
+          "products/mabroom-dates-500g-4.jpg",
+          "products/mabroom-dates-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "safawi-dates-500g",
+        "primary": "products/safawi-dates-500g.jpg",
+        "gallery": [
+          "products/safawi-dates-500g.jpg",
+          "products/safawi-dates-500g-2.jpg",
+          "products/safawi-dates-500g-3.jpg",
+          "products/safawi-dates-500g-4.jpg",
+          "products/safawi-dates-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "sukkari-dates-500g",
+        "primary": "products/sukkari-dates-500g.jpg",
+        "gallery": [
+          "products/sukkari-dates-500g.jpg",
+          "products/sukkari-dates-500g-2.jpg",
+          "products/sukkari-dates-500g-3.jpg",
+          "products/sukkari-dates-500g-4.jpg",
+          "products/sukkari-dates-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "sukkari-dates-1kg",
+        "primary": "products/sukkari-dates-1kg.jpg",
+        "gallery": [
+          "products/sukkari-dates-1kg.jpg",
+          "products/sukkari-dates-1kg-2.jpg",
+          "products/sukkari-dates-1kg-3.jpg",
+          "products/sukkari-dates-1kg-4.jpg",
+          "products/sukkari-dates-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "date-syrup-350g",
+        "primary": "products/date-syrup-350g.jpg",
+        "gallery": [
+          "products/date-syrup-350g.jpg",
+          "products/date-syrup-350g-2.jpg",
+          "products/date-syrup-350g-3.jpg",
+          "products/date-syrup-350g-4.jpg",
+          "products/date-syrup-350g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "turmeric-powder-200g",
+        "primary": "products/turmeric-powder-200g.jpg",
+        "gallery": [
+          "products/turmeric-powder-200g.jpg",
+          "products/turmeric-powder-200g-2.jpg",
+          "products/turmeric-powder-200g-3.jpg",
+          "products/turmeric-powder-200g-4.jpg",
+          "products/turmeric-powder-200g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "turmeric-powder-500g",
+        "primary": "products/turmeric-powder-500g.jpg",
+        "gallery": [
+          "products/turmeric-powder-500g.jpg",
+          "products/turmeric-powder-500g-2.jpg",
+          "products/turmeric-powder-500g-3.jpg",
+          "products/turmeric-powder-500g-4.jpg",
+          "products/turmeric-powder-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "red-chilli-powder-200g",
+        "primary": "products/red-chilli-powder-200g.jpg",
+        "gallery": [
+          "products/red-chilli-powder-200g.jpg",
+          "products/red-chilli-powder-200g-2.jpg",
+          "products/red-chilli-powder-200g-3.jpg",
+          "products/red-chilli-powder-200g-4.jpg",
+          "products/red-chilli-powder-200g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "whole-cumin-200g",
+        "primary": "products/whole-cumin-200g.jpg",
+        "gallery": [
+          "products/whole-cumin-200g.jpg",
+          "products/whole-cumin-200g-2.jpg",
+          "products/whole-cumin-200g-3.jpg",
+          "products/whole-cumin-200g-4.jpg",
+          "products/whole-cumin-200g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "coriander-powder-200g",
+        "primary": "products/coriander-powder-200g.jpg",
+        "gallery": [
+          "products/coriander-powder-200g.jpg",
+          "products/coriander-powder-200g-2.jpg",
+          "products/coriander-powder-200g-3.jpg",
+          "products/coriander-powder-200g-4.jpg",
+          "products/coriander-powder-200g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "garam-masala-100g",
+        "primary": "products/garam-masala-100g.jpg",
+        "gallery": [
+          "products/garam-masala-100g.jpg",
+          "products/garam-masala-100g-2.jpg",
+          "products/garam-masala-100g-3.jpg",
+          "products/garam-masala-100g-4.jpg",
+          "products/garam-masala-100g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "garam-masala-200g",
+        "primary": "products/garam-masala-200g.jpg",
+        "gallery": [
+          "products/garam-masala-200g.jpg",
+          "products/garam-masala-200g-2.jpg",
+          "products/garam-masala-200g-3.jpg",
+          "products/garam-masala-200g-4.jpg",
+          "products/garam-masala-200g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "biryani-masala-100g",
+        "primary": "products/biryani-masala-100g.jpg",
+        "gallery": [
+          "products/biryani-masala-100g.jpg",
+          "products/biryani-masala-100g-2.jpg",
+          "products/biryani-masala-100g-3.jpg",
+          "products/biryani-masala-100g-4.jpg",
+          "products/biryani-masala-100g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "black-pepper-100g",
+        "primary": "products/black-pepper-100g.jpg",
+        "gallery": [
+          "products/black-pepper-100g.jpg",
+          "products/black-pepper-100g-2.jpg",
+          "products/black-pepper-100g-3.jpg",
+          "products/black-pepper-100g-4.jpg",
+          "products/black-pepper-100g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "green-cardamom-50g",
+        "primary": "products/green-cardamom-50g.jpg",
+        "gallery": [
+          "products/green-cardamom-50g.jpg",
+          "products/green-cardamom-50g-2.jpg",
+          "products/green-cardamom-50g-3.jpg",
+          "products/green-cardamom-50g-4.jpg",
+          "products/green-cardamom-50g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "cinnamon-sticks-100g",
+        "primary": "products/cinnamon-sticks-100g.jpg",
+        "gallery": [
+          "products/cinnamon-sticks-100g.jpg",
+          "products/cinnamon-sticks-100g-2.jpg",
+          "products/cinnamon-sticks-100g-3.jpg",
+          "products/cinnamon-sticks-100g-4.jpg",
+          "products/cinnamon-sticks-100g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "cashew-nut-jumbo-500g",
+        "primary": "products/cashew-nut-jumbo-500g.jpg",
+        "gallery": [
+          "products/cashew-nut-jumbo-500g.jpg",
+          "products/cashew-nut-jumbo-500g-2.jpg",
+          "products/cashew-nut-jumbo-500g-3.jpg",
+          "products/cashew-nut-jumbo-500g-4.jpg",
+          "products/cashew-nut-jumbo-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "cashew-nut-jumbo-1kg",
+        "primary": "products/cashew-nut-jumbo-1kg.jpg",
+        "gallery": [
+          "products/cashew-nut-jumbo-1kg.jpg",
+          "products/cashew-nut-jumbo-1kg-2.jpg",
+          "products/cashew-nut-jumbo-1kg-3.jpg",
+          "products/cashew-nut-jumbo-1kg-4.jpg",
+          "products/cashew-nut-jumbo-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "almonds-500g",
+        "primary": "products/almonds-500g.jpg",
+        "gallery": [
+          "products/almonds-500g.jpg",
+          "products/almonds-500g-2.jpg",
+          "products/almonds-500g-3.jpg",
+          "products/almonds-500g-4.jpg",
+          "products/almonds-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "almonds-1kg",
+        "primary": "products/almonds-1kg.jpg",
+        "gallery": [
+          "products/almonds-1kg.jpg",
+          "products/almonds-1kg-2.jpg",
+          "products/almonds-1kg-3.jpg",
+          "products/almonds-1kg-4.jpg",
+          "products/almonds-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "walnuts-500g",
+        "primary": "products/walnuts-500g.jpg",
+        "gallery": [
+          "products/walnuts-500g.jpg",
+          "products/walnuts-500g-2.jpg",
+          "products/walnuts-500g-3.jpg",
+          "products/walnuts-500g-4.jpg",
+          "products/walnuts-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "chia-seeds-250g",
+        "primary": "products/chia-seeds-250g.jpg",
+        "gallery": [
+          "products/chia-seeds-250g.jpg",
+          "products/chia-seeds-250g-2.jpg",
+          "products/chia-seeds-250g-3.jpg",
+          "products/chia-seeds-250g-4.jpg",
+          "products/chia-seeds-250g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "chia-seeds-500g",
+        "primary": "products/chia-seeds-500g.jpg",
+        "gallery": [
+          "products/chia-seeds-500g.jpg",
+          "products/chia-seeds-500g-2.jpg",
+          "products/chia-seeds-500g-3.jpg",
+          "products/chia-seeds-500g-4.jpg",
+          "products/chia-seeds-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "flax-seeds-500g",
+        "primary": "products/flax-seeds-500g.jpg",
+        "gallery": [
+          "products/flax-seeds-500g.jpg",
+          "products/flax-seeds-500g-2.jpg",
+          "products/flax-seeds-500g-3.jpg",
+          "products/flax-seeds-500g-4.jpg",
+          "products/flax-seeds-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "pumpkin-seeds-250g",
+        "primary": "products/pumpkin-seeds-250g.jpg",
+        "gallery": [
+          "products/pumpkin-seeds-250g.jpg",
+          "products/pumpkin-seeds-250g-2.jpg",
+          "products/pumpkin-seeds-250g-3.jpg",
+          "products/pumpkin-seeds-250g-4.jpg",
+          "products/pumpkin-seeds-250g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "sylhet-black-tea-400g",
+        "primary": "products/sylhet-black-tea-400g.jpg",
+        "gallery": [
+          "products/sylhet-black-tea-400g.jpg",
+          "products/sylhet-black-tea-400g-2.jpg",
+          "products/sylhet-black-tea-400g-3.jpg",
+          "products/sylhet-black-tea-400g-4.jpg",
+          "products/sylhet-black-tea-400g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "green-tea-200g",
+        "primary": "products/green-tea-200g.jpg",
+        "gallery": [
+          "products/green-tea-200g.jpg",
+          "products/green-tea-200g-2.jpg",
+          "products/green-tea-200g-3.jpg",
+          "products/green-tea-200g-4.jpg",
+          "products/green-tea-200g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "masala-tea-200g",
+        "primary": "products/masala-tea-200g.jpg",
+        "gallery": [
+          "products/masala-tea-200g.jpg",
+          "products/masala-tea-200g-2.jpg",
+          "products/masala-tea-200g-3.jpg",
+          "products/masala-tea-200g-4.jpg",
+          "products/masala-tea-200g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "arabica-coffee-beans-250g",
+        "primary": "products/arabica-coffee-beans-250g.jpg",
+        "gallery": [
+          "products/arabica-coffee-beans-250g.jpg",
+          "products/arabica-coffee-beans-250g-2.jpg",
+          "products/arabica-coffee-beans-250g-3.jpg",
+          "products/arabica-coffee-beans-250g-4.jpg",
+          "products/arabica-coffee-beans-250g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "ground-coffee-250g",
+        "primary": "products/ground-coffee-250g.jpg",
+        "gallery": [
+          "products/ground-coffee-250g.jpg",
+          "products/ground-coffee-250g-2.jpg",
+          "products/ground-coffee-250g-3.jpg",
+          "products/ground-coffee-250g-4.jpg",
+          "products/ground-coffee-250g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "chinigura-rice-5kg",
+        "primary": "products/chinigura-rice-5kg.jpg",
+        "gallery": [
+          "products/chinigura-rice-5kg.jpg",
+          "products/chinigura-rice-5kg-2.jpg",
+          "products/chinigura-rice-5kg-3.jpg",
+          "products/chinigura-rice-5kg-4.jpg",
+          "products/chinigura-rice-5kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "kataribhog-rice-5kg",
+        "primary": "products/kataribhog-rice-5kg.jpg",
+        "gallery": [
+          "products/kataribhog-rice-5kg.jpg",
+          "products/kataribhog-rice-5kg-2.jpg",
+          "products/kataribhog-rice-5kg-3.jpg",
+          "products/kataribhog-rice-5kg-4.jpg",
+          "products/kataribhog-rice-5kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "brown-rice-2kg",
+        "primary": "products/brown-rice-2kg.jpg",
+        "gallery": [
+          "products/brown-rice-2kg.jpg",
+          "products/brown-rice-2kg-2.jpg",
+          "products/brown-rice-2kg-3.jpg",
+          "products/brown-rice-2kg-4.jpg",
+          "products/brown-rice-2kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "brown-rice-5kg",
+        "primary": "products/brown-rice-5kg.jpg",
+        "gallery": [
+          "products/brown-rice-5kg.jpg",
+          "products/brown-rice-5kg-2.jpg",
+          "products/brown-rice-5kg-3.jpg",
+          "products/brown-rice-5kg-4.jpg",
+          "products/brown-rice-5kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "black-rice-1kg",
+        "primary": "products/black-rice-1kg.jpg",
+        "gallery": [
+          "products/black-rice-1kg.jpg",
+          "products/black-rice-1kg-2.jpg",
+          "products/black-rice-1kg-3.jpg",
+          "products/black-rice-1kg-4.jpg",
+          "products/black-rice-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "whole-wheat-atta-2kg",
+        "primary": "products/whole-wheat-atta-2kg.jpg",
+        "gallery": [
+          "products/whole-wheat-atta-2kg.jpg",
+          "products/whole-wheat-atta-2kg-2.jpg",
+          "products/whole-wheat-atta-2kg-3.jpg",
+          "products/whole-wheat-atta-2kg-4.jpg",
+          "products/whole-wheat-atta-2kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "whole-wheat-atta-5kg",
+        "primary": "products/whole-wheat-atta-5kg.jpg",
+        "gallery": [
+          "products/whole-wheat-atta-5kg.jpg",
+          "products/whole-wheat-atta-5kg-2.jpg",
+          "products/whole-wheat-atta-5kg-3.jpg",
+          "products/whole-wheat-atta-5kg-4.jpg",
+          "products/whole-wheat-atta-5kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "rice-flour-1kg",
+        "primary": "products/rice-flour-1kg.jpg",
+        "gallery": [
+          "products/rice-flour-1kg.jpg",
+          "products/rice-flour-1kg-2.jpg",
+          "products/rice-flour-1kg-3.jpg",
+          "products/rice-flour-1kg-4.jpg",
+          "products/rice-flour-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "chickpea-flour-1kg",
+        "primary": "products/chickpea-flour-1kg.jpg",
+        "gallery": [
+          "products/chickpea-flour-1kg.jpg",
+          "products/chickpea-flour-1kg-2.jpg",
+          "products/chickpea-flour-1kg-3.jpg",
+          "products/chickpea-flour-1kg-4.jpg",
+          "products/chickpea-flour-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "masoor-dal-1kg",
+        "primary": "products/masoor-dal-1kg.jpg",
+        "gallery": [
+          "products/masoor-dal-1kg.jpg",
+          "products/masoor-dal-1kg-2.jpg",
+          "products/masoor-dal-1kg-3.jpg",
+          "products/masoor-dal-1kg-4.jpg",
+          "products/masoor-dal-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "masoor-dal-2kg",
+        "primary": "products/masoor-dal-2kg.jpg",
+        "gallery": [
+          "products/masoor-dal-2kg.jpg",
+          "products/masoor-dal-2kg-2.jpg",
+          "products/masoor-dal-2kg-3.jpg",
+          "products/masoor-dal-2kg-4.jpg",
+          "products/masoor-dal-2kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "moong-dal-1kg",
+        "primary": "products/moong-dal-1kg.jpg",
+        "gallery": [
+          "products/moong-dal-1kg.jpg",
+          "products/moong-dal-1kg-2.jpg",
+          "products/moong-dal-1kg-3.jpg",
+          "products/moong-dal-1kg-4.jpg",
+          "products/moong-dal-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "mango-pickle-400g",
+        "primary": "products/mango-pickle-400g.jpg",
+        "gallery": [
+          "products/mango-pickle-400g.jpg",
+          "products/mango-pickle-400g-2.jpg",
+          "products/mango-pickle-400g-3.jpg",
+          "products/mango-pickle-400g-4.jpg",
+          "products/mango-pickle-400g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "garlic-pickle-400g",
+        "primary": "products/garlic-pickle-400g.jpg",
+        "gallery": [
+          "products/garlic-pickle-400g.jpg",
+          "products/garlic-pickle-400g-2.jpg",
+          "products/garlic-pickle-400g-3.jpg",
+          "products/garlic-pickle-400g-4.jpg",
+          "products/garlic-pickle-400g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "mixed-pickle-400g",
+        "primary": "products/mixed-pickle-400g.jpg",
+        "gallery": [
+          "products/mixed-pickle-400g.jpg",
+          "products/mixed-pickle-400g-2.jpg",
+          "products/mixed-pickle-400g-3.jpg",
+          "products/mixed-pickle-400g-4.jpg",
+          "products/mixed-pickle-400g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "organic-moringa-powder-200g",
+        "primary": "products/organic-moringa-powder-200g.jpg",
+        "gallery": [
+          "products/organic-moringa-powder-200g.jpg",
+          "products/organic-moringa-powder-200g-2.jpg",
+          "products/organic-moringa-powder-200g-3.jpg",
+          "products/organic-moringa-powder-200g-4.jpg",
+          "products/organic-moringa-powder-200g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "organic-coconut-sugar-500g",
+        "primary": "products/organic-coconut-sugar-500g.jpg",
+        "gallery": [
+          "products/organic-coconut-sugar-500g.jpg",
+          "products/organic-coconut-sugar-500g-2.jpg",
+          "products/organic-coconut-sugar-500g-3.jpg",
+          "products/organic-coconut-sugar-500g-4.jpg",
+          "products/organic-coconut-sugar-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "certified-quinoa-500g",
+        "primary": "products/certified-quinoa-500g.jpg",
+        "gallery": [
+          "products/certified-quinoa-500g.jpg",
+          "products/certified-quinoa-500g-2.jpg",
+          "products/certified-quinoa-500g-3.jpg",
+          "products/certified-quinoa-500g-4.jpg",
+          "products/certified-quinoa-500g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "organic-rolled-oats-1kg",
+        "primary": "products/organic-rolled-oats-1kg.jpg",
+        "gallery": [
+          "products/organic-rolled-oats-1kg.jpg",
+          "products/organic-rolled-oats-1kg-2.jpg",
+          "products/organic-rolled-oats-1kg-3.jpg",
+          "products/organic-rolled-oats-1kg-4.jpg",
+          "products/organic-rolled-oats-1kg-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "apple-cider-vinegar-500ml",
+        "primary": "products/apple-cider-vinegar-500ml.jpg",
+        "gallery": [
+          "products/apple-cider-vinegar-500ml.jpg",
+          "products/apple-cider-vinegar-500ml-2.jpg",
+          "products/apple-cider-vinegar-500ml-3.jpg",
+          "products/apple-cider-vinegar-500ml-4.jpg",
+          "products/apple-cider-vinegar-500ml-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "spirulina-powder-200g",
+        "primary": "products/spirulina-powder-200g.jpg",
+        "gallery": [
+          "products/spirulina-powder-200g.jpg",
+          "products/spirulina-powder-200g-2.jpg",
+          "products/spirulina-powder-200g-3.jpg",
+          "products/spirulina-powder-200g-4.jpg",
+          "products/spirulina-powder-200g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "psyllium-husk-250g",
+        "primary": "products/psyllium-husk-250g.jpg",
+        "gallery": [
+          "products/psyllium-husk-250g.jpg",
+          "products/psyllium-husk-250g-2.jpg",
+          "products/psyllium-husk-250g-3.jpg",
+          "products/psyllium-husk-250g-4.jpg",
+          "products/psyllium-husk-250g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      },
+      {
+        "slug": "beetroot-powder-200g",
+        "primary": "products/beetroot-powder-200g.jpg",
+        "gallery": [
+          "products/beetroot-powder-200g.jpg",
+          "products/beetroot-powder-200g-2.jpg",
+          "products/beetroot-powder-200g-3.jpg",
+          "products/beetroot-powder-200g-4.jpg",
+          "products/beetroot-powder-200g-5.jpg"
+        ],
+        "ratio": "1:1 square pack shot on white, 1000x1000; thumbs derived",
+        "where": "Cards, gallery, cart, search"
+      }
+    ],
+    "combos": [
+      {
+        "slug": "danadar-gurr-family-pack",
+        "path": "combos/danadar-gurr-family-pack.jpg",
+        "ratio": "1:1, full-view",
+        "where": "Combo card/page"
+      },
+      {
+        "slug": "ghee-and-gurr-winter-combo",
+        "path": "combos/ghee-and-gurr-winter-combo.jpg",
+        "ratio": "1:1, full-view",
+        "where": "Combo card/page"
+      },
+      {
+        "slug": "honey-tasting-combo",
+        "path": "combos/honey-tasting-combo.jpg",
+        "ratio": "1:1, full-view",
+        "where": "Combo card/page"
+      },
+      {
+        "slug": "mustard-oil-saver-combo",
+        "path": "combos/mustard-oil-saver-combo.jpg",
+        "ratio": "1:1, full-view",
+        "where": "Combo card/page"
+      },
+      {
+        "slug": "ramadan-dates-combo",
+        "path": "combos/ramadan-dates-combo.jpg",
+        "ratio": "1:1, full-view",
+        "where": "Combo card/page"
+      },
+      {
+        "slug": "daily-spice-box",
+        "path": "combos/daily-spice-box.jpg",
+        "ratio": "1:1, full-view",
+        "where": "Combo card/page"
+      },
+      {
+        "slug": "nuts-and-seeds-combo",
+        "path": "combos/nuts-and-seeds-combo.jpg",
+        "ratio": "1:1, full-view",
+        "where": "Combo card/page"
+      },
+      {
+        "slug": "breakfast-pantry-combo",
+        "path": "combos/breakfast-pantry-combo.jpg",
+        "ratio": "1:1, full-view",
+        "where": "Combo card/page"
+      },
+      {
+        "slug": "rice-and-dal-family-combo",
+        "path": "combos/rice-and-dal-family-combo.jpg",
+        "ratio": "1:1, full-view",
+        "where": "Combo card/page"
+      },
+      {
+        "slug": "tea-time-combo",
+        "path": "combos/tea-time-combo.jpg",
+        "ratio": "1:1, full-view",
+        "where": "Combo card/page"
+      }
+    ],
+    "brands": [
+      {
+        "slug": "natural-bazar-select",
+        "path": "brands/natural-bazar-select.png",
+        "ratio": "transparent logo on white card, ~400x240 canvas",
+        "where": "Brands rail/page"
+      },
+      {
+        "slug": "padma-organics",
+        "path": "brands/padma-organics.png",
+        "ratio": "transparent logo on white card, ~400x240 canvas",
+        "where": "Brands rail/page"
+      },
+      {
+        "slug": "sundar-farms",
+        "path": "brands/sundar-farms.png",
+        "ratio": "transparent logo on white card, ~400x240 canvas",
+        "where": "Brands rail/page"
+      },
+      {
+        "slug": "gram-harvest",
+        "path": "brands/gram-harvest.png",
+        "ratio": "transparent logo on white card, ~400x240 canvas",
+        "where": "Brands rail/page"
+      },
+      {
+        "slug": "meghna-foods",
+        "path": "brands/meghna-foods.png",
+        "ratio": "transparent logo on white card, ~400x240 canvas",
+        "where": "Brands rail/page"
+      },
+      {
+        "slug": "surma-spice",
+        "path": "brands/surma-spice.png",
+        "ratio": "transparent logo on white card, ~400x240 canvas",
+        "where": "Brands rail/page"
+      },
+      {
+        "slug": "jamuna-mills",
+        "path": "brands/jamuna-mills.png",
+        "ratio": "transparent logo on white card, ~400x240 canvas",
+        "where": "Brands rail/page"
+      },
+      {
+        "slug": "barishal-naturals",
+        "path": "brands/barishal-naturals.png",
+        "ratio": "transparent logo on white card, ~400x240 canvas",
+        "where": "Brands rail/page"
+      },
+      {
+        "slug": "sylhet-tea-co",
+        "path": "brands/sylhet-tea-co.png",
+        "ratio": "transparent logo on white card, ~400x240 canvas",
+        "where": "Brands rail/page"
+      },
+      {
+        "slug": "rajshahi-pantry",
+        "path": "brands/rajshahi-pantry.png",
+        "ratio": "transparent logo on white card, ~400x240 canvas",
+        "where": "Brands rail/page"
+      },
+      {
+        "slug": "khulna-coast",
+        "path": "brands/khulna-coast.png",
+        "ratio": "transparent logo on white card, ~400x240 canvas",
+        "where": "Brands rail/page"
+      },
+      {
+        "slug": "chattogram-dry-fruits",
+        "path": "brands/chattogram-dry-fruits.png",
+        "ratio": "transparent logo on white card, ~400x240 canvas",
+        "where": "Brands rail/page"
+      },
+      {
+        "slug": "rangpur-grains",
+        "path": "brands/rangpur-grains.png",
+        "ratio": "transparent logo on white card, ~400x240 canvas",
+        "where": "Brands rail/page"
+      },
+      {
+        "slug": "cumilla-kitchen",
+        "path": "brands/cumilla-kitchen.png",
+        "ratio": "transparent logo on white card, ~400x240 canvas",
+        "where": "Brands rail/page"
+      },
+      {
+        "slug": "mymensingh-dairy",
+        "path": "brands/mymensingh-dairy.png",
+        "ratio": "transparent logo on white card, ~400x240 canvas",
+        "where": "Brands rail/page"
+      },
+      {
+        "slug": "demo-pantry",
+        "path": "brands/demo-pantry.png",
+        "ratio": "transparent logo on white card, ~400x240 canvas",
+        "where": "Brands rail/page"
+      }
+    ],
+    "testimonial_avatars": [
+      {
+        "path": "testimonials/avatar-1.jpg",
+        "ratio": "1:1 small round"
+      },
+      {
+        "path": "testimonials/avatar-2.jpg",
+        "ratio": "1:1 small round"
+      },
+      {
+        "path": "testimonials/avatar-3.jpg",
+        "ratio": "1:1 small round"
+      },
+      {
+        "path": "testimonials/avatar-4.jpg",
+        "ratio": "1:1 small round"
+      },
+      {
+        "path": "testimonials/avatar-5.jpg",
+        "ratio": "1:1 small round"
+      }
+    ],
+    "empty_states": {
+      "cart": {
+        "path": "empty/cart.svg",
+        "ratio": "illustration, transparent"
+      },
+      "wishlist": {
+        "path": "empty/wishlist.svg",
+        "ratio": "illustration, transparent"
+      },
+      "orders": {
+        "path": "empty/orders.svg",
+        "ratio": "illustration, transparent"
+      },
+      "tracking": {
+        "path": "empty/tracking.svg",
+        "ratio": "illustration, transparent"
+      },
+      "search": {
+        "path": "empty/search.svg",
+        "ratio": "illustration, transparent"
+      },
+      "404": {
+        "path": "empty/404.svg",
+        "ratio": "illustration, transparent"
+      }
+    },
+    "footer": {
+      "payment_strip": "footer/payment-methods.png",
+      "google_play": "footer/google-play.png",
+      "app_store": "footer/app-store.png"
+    },
+    "placeholder": {
+      "path": "placeholder/product-gray.svg",
+      "ratio": "1:1 gray skeleton while loading"
+    }
+  }
+}

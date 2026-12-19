@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+/* Tokens: architecture.md §2 (ESTIMATED hex) via part-1-foundation/tokens.css */
+@theme inline {
+  --font-sans: var(--font-inter), var(--font-hind), "Noto Sans Bengali", system-ui, sans-serif;
+  --font-bn: var(--font-hind), "Noto Sans Bengali", var(--font-inter), sans-serif;
+}
+@theme {
+  --color-primary: #f97316;
+  --color-primary-hover: #ea580c;
+  --color-brand: #0b2e24;
+  --color-brand-2: #123d30;
+  --color-cream: #fff7ed;
+  --color-band: #f8f9fa;
+  --color-save: #84cc16;
+  --color-danger: #e11d2e;
+  --color-combo: #facc15;
+  --color-success: #16a34a;
+  --color-whatsapp: #25d366;
+  --color-call: #1e3a5f;
+  --color-ink: #111827;
+  --color-body: #374151;
+  --color-muted: #6b7280;
+  --color-line: #e5e7eb;
+  --color-input: #f1f3f5;
+  --color-checkout: #edf2f7;
+  --radius-card: 10px;
+  --radius-card-lg: 16px;
+  --shadow-card: 0 1px 2px rgb(17 24 39 / 0.04);
+  --shadow-pop: 0 12px 32px rgb(17 24 39 / 0.14);
+  --shadow-drawer: -16px 0 40px rgb(17 24 39 / 0.18);
+}
+
+body { @apply bg-white font-sans text-sm leading-normal text-body antialiased; }
+.bn, :lang(bn) { font-family: var(--font-bn); }
+.wrap { @apply mx-auto w-full max-w-[1280px] px-4 sm:px-6; }
+.section { @apply py-8 md:py-11; }
+.micro-label { @apply text-xs font-bold uppercase tracking-[0.06em] text-ink; }
+.input { @apply w-full rounded-md border border-line bg-white px-3 py-2.5 text-sm text-ink outline-none placeholder:text-muted focus:border-primary focus:ring-2 focus:ring-primary/25; }
+.card { @apply rounded-card border border-line bg-white shadow-card; }
+
+/* Horizontal rails: 5 visible desktop, 3 tablet, ~2 mobile */
+.rail { @apply flex snap-x snap-mandatory gap-3 overflow-x-auto pb-1 md:gap-5; scrollbar-width: none; }
+.rail::-webkit-scrollbar { display: none; }
+.rail > * { @apply w-[calc(50%-6px)] shrink-0 snap-start sm:w-[calc(33.333%-14px)] lg:w-[calc(20%-16px)]; }
+.rail-4 > * { @apply lg:w-[calc(25%-15px)]; }
+.no-scrollbar { scrollbar-width: none; } .no-scrollbar::-webkit-scrollbar { display: none; }
+
+@keyframes nb-toast { from { opacity: 0; transform: translateY(-6px); } }
+.nb-toast { animation: nb-toast 0.18s ease-out; }
+@keyframes nb-fade { from { opacity: 0; } }
+.nb-fade { animation: nb-fade 0.45s ease-out; }
+.prose-nb h3 { @apply mb-2 mt-4 text-base font-bold text-ink; }
+.prose-nb p { @apply mb-3; }
+.prose-nb ul { @apply mb-3 list-disc space-y-1 pl-5; }
+.prose-nb a { @apply text-primary hover:underline; }

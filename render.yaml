@@ -1,0 +1,31 @@
+# Render blueprint: FastAPI backend + Postgres. Frontend is on Vercel.
+databases:
+  - name: natural-bazar-db
+    plan: free
+    databaseName: natural_bazar
+services:
+  - type: web
+    name: natural-bazar-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m app.seed && uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: DATABASE_URL
+        fromDatabase:
+          name: natural-bazar-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: DEMO_CUSTOMER_PASSWORD
+        generateValue: true
+      - key: DEBUG
+        value: "false"
+      - key: CORS_ORIGINS
+        sync: false

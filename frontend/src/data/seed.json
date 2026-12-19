@@ -1,0 +1,4297 @@
+{
+  "meta": {
+    "name": "Natural Bazar demo catalog (Part 1)",
+    "currency": "BDT",
+    "delivery_charge_default": 70,
+    "variation_model": "Option C: separate products + product_group sibling chips",
+    "copy": "Original demo copy; no third-party descriptions, testimonials, logo or images"
+  },
+  "categories": [
+    {
+      "slug": "offer-zone",
+      "name": "Offer Zone",
+      "parent_slug": null,
+      "sort_order": 1,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": true,
+      "is_featured_tile": false,
+      "tile_label": "Offer Zone",
+      "nav_label": "Offer Zone",
+      "image_path": "categories/offer-zone.jpg"
+    },
+    {
+      "slug": "honey",
+      "name": "Honey",
+      "parent_slug": null,
+      "sort_order": 2,
+      "show_in_nav": true,
+      "show_in_footer": true,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": true,
+      "tile_label": "Honey",
+      "nav_label": "Honey",
+      "image_path": "categories/honey.jpg"
+    },
+    {
+      "slug": "oil-ghee",
+      "name": "Oil & Ghee",
+      "parent_slug": null,
+      "sort_order": 3,
+      "show_in_nav": true,
+      "show_in_footer": true,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": true,
+      "tile_label": "Oil & Ghee",
+      "nav_label": "Oil & Ghee",
+      "image_path": "categories/oil-ghee.jpg"
+    },
+    {
+      "slug": "gurr",
+      "name": "Gurr",
+      "parent_slug": null,
+      "sort_order": 4,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": true,
+      "is_featured_tile": true,
+      "tile_label": "Gurr",
+      "nav_label": "Gurr",
+      "image_path": "categories/gurr.jpg"
+    },
+    {
+      "slug": "dates",
+      "name": "Dates",
+      "parent_slug": null,
+      "sort_order": 5,
+      "show_in_nav": true,
+      "show_in_footer": true,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": true,
+      "tile_label": "Dates",
+      "nav_label": "Dates",
+      "image_path": "categories/dates.jpg"
+    },
+    {
+      "slug": "spices",
+      "name": "Spices",
+      "parent_slug": null,
+      "sort_order": 6,
+      "show_in_nav": true,
+      "show_in_footer": true,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": true,
+      "tile_label": "Spices",
+      "nav_label": "Spices",
+      "image_path": "categories/spices.jpg"
+    },
+    {
+      "slug": "nuts-seeds",
+      "name": "Nuts & Seeds",
+      "parent_slug": null,
+      "sort_order": 7,
+      "show_in_nav": true,
+      "show_in_footer": true,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": true,
+      "tile_label": "Nuts & Seeds",
+      "nav_label": "Nuts & Seeds",
+      "image_path": "categories/nuts-seeds.jpg"
+    },
+    {
+      "slug": "beverage",
+      "name": "Beverage",
+      "parent_slug": null,
+      "sort_order": 8,
+      "show_in_nav": true,
+      "show_in_footer": true,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": true,
+      "tile_label": "Beverage",
+      "nav_label": "Beverage",
+      "image_path": "categories/beverage.jpg"
+    },
+    {
+      "slug": "rice",
+      "name": "Rice",
+      "parent_slug": null,
+      "sort_order": 9,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": true,
+      "tile_label": "Rice",
+      "nav_label": "Rice",
+      "image_path": "categories/rice.jpg"
+    },
+    {
+      "slug": "flours-lentils",
+      "name": "Flours & Lentils",
+      "parent_slug": null,
+      "sort_order": 10,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": true,
+      "tile_label": "Flours & Lentils",
+      "nav_label": "Flours & Lentils",
+      "image_path": "categories/flours-lentils.jpg"
+    },
+    {
+      "slug": "organic-certified",
+      "name": "Organic Certified",
+      "parent_slug": null,
+      "sort_order": 11,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": true,
+      "tile_label": "Organic",
+      "nav_label": "Certified",
+      "image_path": "categories/organic-certified.jpg"
+    },
+    {
+      "slug": "pickle",
+      "name": "Pickle",
+      "parent_slug": null,
+      "sort_order": 12,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "tile_label": "Pickle",
+      "nav_label": "Pickle",
+      "image_path": "categories/pickle.jpg"
+    },
+    {
+      "slug": "functional-food",
+      "name": "Functional Food",
+      "parent_slug": null,
+      "sort_order": 13,
+      "show_in_nav": false,
+      "show_in_footer": true,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": true,
+      "tile_label": "Functional Food",
+      "nav_label": "Functional Food",
+      "image_path": "categories/functional-food.jpg"
+    },
+    {
+      "slug": "sundarban-honey",
+      "name": "Sundarban Honey",
+      "parent_slug": "honey",
+      "sort_order": 1,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "black-seed-honey",
+      "name": "Black Seed Honey",
+      "parent_slug": "honey",
+      "sort_order": 2,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "lychee-flower-honey",
+      "name": "Lychee Flower Honey",
+      "parent_slug": "honey",
+      "sort_order": 3,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "african-organic-honey",
+      "name": "African Organic Honey",
+      "parent_slug": "honey",
+      "sort_order": 4,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "sidr-honey",
+      "name": "Sidr Honey",
+      "parent_slug": "honey",
+      "sort_order": 5,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "honeycomb",
+      "name": "Honeycomb",
+      "parent_slug": "honey",
+      "sort_order": 6,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "honey-sachet-box",
+      "name": "Honey Sachet Box",
+      "parent_slug": "honey",
+      "sort_order": 7,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "crystal-honey",
+      "name": "Crystal Honey",
+      "parent_slug": "honey",
+      "sort_order": 8,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "cooking-oil",
+      "name": "Cooking Oil",
+      "parent_slug": "oil-ghee",
+      "sort_order": 1,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "coconut-oil",
+      "name": "Coconut Oil",
+      "parent_slug": "oil-ghee",
+      "sort_order": 2,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "olive-oil",
+      "name": "Olive Oil",
+      "parent_slug": "oil-ghee",
+      "sort_order": 3,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "ghee",
+      "name": "Ghee",
+      "parent_slug": "oil-ghee",
+      "sort_order": 4,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "mustard-oil",
+      "name": "Mustard Oil",
+      "parent_slug": "oil-ghee",
+      "sort_order": 5,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "cumin-seed-oil",
+      "name": "Cumin Seed Oil",
+      "parent_slug": "oil-ghee",
+      "sort_order": 6,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "ajwa-dates",
+      "name": "Ajwa Dates",
+      "parent_slug": "dates",
+      "sort_order": 1,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "medjool-dates",
+      "name": "Medjool Dates",
+      "parent_slug": "dates",
+      "sort_order": 2,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "mabroom-dates",
+      "name": "Mabroom Dates",
+      "parent_slug": "dates",
+      "sort_order": 3,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "safawi-dates",
+      "name": "Safawi Dates",
+      "parent_slug": "dates",
+      "sort_order": 4,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "sukkari-dates",
+      "name": "Sukkari Dates",
+      "parent_slug": "dates",
+      "sort_order": 5,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "whole-spices",
+      "name": "Whole Spices",
+      "parent_slug": "spices",
+      "sort_order": 1,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "basic-spices",
+      "name": "Basic Spices",
+      "parent_slug": "spices",
+      "sort_order": 2,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "mixed-spices",
+      "name": "Mixed Spices",
+      "parent_slug": "spices",
+      "sort_order": 3,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "nuts",
+      "name": "Nuts",
+      "parent_slug": "nuts-seeds",
+      "sort_order": 1,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "seeds",
+      "name": "Seeds",
+      "parent_slug": "nuts-seeds",
+      "sort_order": 2,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "tea",
+      "name": "Tea",
+      "parent_slug": "beverage",
+      "sort_order": 1,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "coffee",
+      "name": "Coffee",
+      "parent_slug": "beverage",
+      "sort_order": 2,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "flours",
+      "name": "Flours",
+      "parent_slug": "flours-lentils",
+      "sort_order": 1,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "lentils",
+      "name": "Lentils",
+      "parent_slug": "flours-lentils",
+      "sort_order": 2,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "organic",
+      "name": "Organic",
+      "parent_slug": "functional-food",
+      "sort_order": 1,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    },
+    {
+      "slug": "certified",
+      "name": "Certified",
+      "parent_slug": "functional-food",
+      "sort_order": 2,
+      "show_in_nav": true,
+      "show_in_footer": false,
+      "is_mixed_products_combos": false,
+      "is_featured_tile": false,
+      "image_path": null
+    }
+  ],
+  "brands": [
+    {
+      "slug": "natural-bazar-select",
+      "name": "Natural Bazar Select",
+      "logo_path": "brands/natural-bazar-select.png",
+      "description": "Demo brand: Natural Bazar Select supplies small-batch pantry staples for this prototype catalog.",
+      "sort_order": 1
+    },
+    {
+      "slug": "padma-organics",
+      "name": "Padma Organics",
+      "logo_path": "brands/padma-organics.png",
+      "description": "Demo brand: Padma Organics supplies small-batch pantry staples for this prototype catalog.",
+      "sort_order": 2
+    },
+    {
+      "slug": "sundar-farms",
+      "name": "Sundar Farms",
+      "logo_path": "brands/sundar-farms.png",
+      "description": "Demo brand: Sundar Farms supplies small-batch pantry staples for this prototype catalog.",
+      "sort_order": 3
+    },
+    {
+      "slug": "gram-harvest",
+      "name": "Gram Harvest",
+      "logo_path": "brands/gram-harvest.png",
+      "description": "Demo brand: Gram Harvest supplies small-batch pantry staples for this prototype catalog.",
+      "sort_order": 4
+    },
+    {
+      "slug": "meghna-foods",
+      "name": "Meghna Foods",
+      "logo_path": "brands/meghna-foods.png",
+      "description": "Demo brand: Meghna Foods supplies small-batch pantry staples for this prototype catalog.",
+      "sort_order": 5
+    },
+    {
+      "slug": "surma-spice",
+      "name": "Surma Spice",
+      "logo_path": "brands/surma-spice.png",
+      "description": "Demo brand: Surma Spice supplies small-batch pantry staples for this prototype catalog.",
+      "sort_order": 6
+    },
+    {
+      "slug": "jamuna-mills",
+      "name": "Jamuna Mills",
+      "logo_path": "brands/jamuna-mills.png",
+      "description": "Demo brand: Jamuna Mills supplies small-batch pantry staples for this prototype catalog.",
+      "sort_order": 7
+    },
+    {
+      "slug": "barishal-naturals",
+      "name": "Barishal Naturals",
+      "logo_path": "brands/barishal-naturals.png",
+      "description": "Demo brand: Barishal Naturals supplies small-batch pantry staples for this prototype catalog.",
+      "sort_order": 8
+    },
+    {
+      "slug": "sylhet-tea-co",
+      "name": "Sylhet Tea Co",
+      "logo_path": "brands/sylhet-tea-co.png",
+      "description": "Demo brand: Sylhet Tea Co supplies small-batch pantry staples for this prototype catalog.",
+      "sort_order": 9
+    },
+    {
+      "slug": "rajshahi-pantry",
+      "name": "Rajshahi Pantry",
+      "logo_path": "brands/rajshahi-pantry.png",
+      "description": "Demo brand: Rajshahi Pantry supplies small-batch pantry staples for this prototype catalog.",
+      "sort_order": 10
+    },
+    {
+      "slug": "khulna-coast",
+      "name": "Khulna Coast",
+      "logo_path": "brands/khulna-coast.png",
+      "description": "Demo brand: Khulna Coast supplies small-batch pantry staples for this prototype catalog.",
+      "sort_order": 11
+    },
+    {
+      "slug": "chattogram-dry-fruits",
+      "name": "Chattogram Dry Fruits",
+      "logo_path": "brands/chattogram-dry-fruits.png",
+      "description": "Demo brand: Chattogram Dry Fruits supplies small-batch pantry staples for this prototype catalog.",
+      "sort_order": 12
+    },
+    {
+      "slug": "rangpur-grains",
+      "name": "Rangpur Grains",
+      "logo_path": "brands/rangpur-grains.png",
+      "description": "Demo brand: Rangpur Grains supplies small-batch pantry staples for this prototype catalog.",
+      "sort_order": 13
+    },
+    {
+      "slug": "cumilla-kitchen",
+      "name": "Cumilla Kitchen",
+      "logo_path": "brands/cumilla-kitchen.png",
+      "description": "Demo brand: Cumilla Kitchen supplies small-batch pantry staples for this prototype catalog.",
+      "sort_order": 14
+    },
+    {
+      "slug": "mymensingh-dairy",
+      "name": "Mymensingh Dairy",
+      "logo_path": "brands/mymensingh-dairy.png",
+      "description": "Demo brand: Mymensingh Dairy supplies small-batch pantry staples for this prototype catalog.",
+      "sort_order": 15
+    },
+    {
+      "slug": "demo-pantry",
+      "name": "Demo Pantry",
+      "logo_path": "brands/demo-pantry.png",
+      "description": "Demo brand: Demo Pantry supplies small-batch pantry staples for this prototype catalog.",
+      "sort_order": 16
+    }
+  ],
+  "product_groups": [
+    {
+      "slug": "black-seed-honey",
+      "name": "Black Seed Honey"
+    },
+    {
+      "slug": "sundarban-wild-honey",
+      "name": "Sundarban Wild Honey"
+    },
+    {
+      "slug": "lychee-flower-honey",
+      "name": "Lychee Flower Honey"
+    },
+    {
+      "slug": "sidr-honey",
+      "name": "Sidr Honey"
+    },
+    {
+      "slug": "raw-honeycomb",
+      "name": "Raw Honeycomb"
+    },
+    {
+      "slug": "honey-sachet-box",
+      "name": "Honey Sachet Box"
+    },
+    {
+      "slug": "crystal-honey",
+      "name": "Crystal Honey"
+    },
+    {
+      "slug": "african-organic-honey",
+      "name": "African Organic Honey"
+    },
+    {
+      "slug": "cold-pressed-mustard-oil",
+      "name": "Cold-Pressed Mustard Oil"
+    },
+    {
+      "slug": "gawa-ghee",
+      "name": "Gawa Ghee"
+    },
+    {
+      "slug": "virgin-coconut-oil",
+      "name": "Virgin Coconut Oil"
+    },
+    {
+      "slug": "extra-virgin-olive-oil",
+      "name": "Extra Virgin Olive Oil"
+    },
+    {
+      "slug": "black-cumin-seed-oil",
+      "name": "Black Cumin Seed Oil"
+    },
+    {
+      "slug": "sunflower-cooking-oil",
+      "name": "Sunflower Cooking Oil"
+    },
+    {
+      "slug": "jhola-gurr",
+      "name": "Jhola Gurr"
+    },
+    {
+      "slug": "danadar-gurr",
+      "name": "Danadar Gurr"
+    },
+    {
+      "slug": "patali-gurr",
+      "name": "Patali Gurr"
+    },
+    {
+      "slug": "coconut-gurr",
+      "name": "Coconut Gurr"
+    },
+    {
+      "slug": "ajwa-dates",
+      "name": "Ajwa Dates"
+    },
+    {
+      "slug": "medjool-dates",
+      "name": "Medjool Dates"
+    },
+    {
+      "slug": "mabroom-dates",
+      "name": "Mabroom Dates"
+    },
+    {
+      "slug": "safawi-dates",
+      "name": "Safawi Dates"
+    },
+    {
+      "slug": "sukkari-dates",
+      "name": "Sukkari Dates"
+    },
+    {
+      "slug": "date-syrup",
+      "name": "Date Syrup"
+    },
+    {
+      "slug": "turmeric-powder",
+      "name": "Turmeric Powder"
+    },
+    {
+      "slug": "red-chilli-powder",
+      "name": "Red Chilli Powder"
+    },
+    {
+      "slug": "whole-cumin",
+      "name": "Whole Cumin"
+    },
+    {
+      "slug": "coriander-powder",
+      "name": "Coriander Powder"
+    },
+    {
+      "slug": "garam-masala",
+      "name": "Garam Masala"
+    },
+    {
+      "slug": "biryani-masala",
+      "name": "Biryani Masala"
+    },
+    {
+      "slug": "black-pepper",
+      "name": "Black Pepper"
+    },
+    {
+      "slug": "green-cardamom",
+      "name": "Green Cardamom"
+    },
+    {
+      "slug": "cinnamon-sticks",
+      "name": "Cinnamon Sticks"
+    },
+    {
+      "slug": "cashew-nut-jumbo",
+      "name": "Cashew Nut Jumbo"
+    },
+    {
+      "slug": "almonds",
+      "name": "Almonds"
+    },
+    {
+      "slug": "walnuts",
+      "name": "Walnuts"
+    },
+    {
+      "slug": "chia-seeds",
+      "name": "Chia Seeds"
+    },
+    {
+      "slug": "flax-seeds",
+      "name": "Flax Seeds"
+    },
+    {
+      "slug": "pumpkin-seeds",
+      "name": "Pumpkin Seeds"
+    },
+    {
+      "slug": "sylhet-black-tea",
+      "name": "Sylhet Black Tea"
+    },
+    {
+      "slug": "green-tea",
+      "name": "Green Tea"
+    },
+    {
+      "slug": "masala-tea",
+      "name": "Masala Tea"
+    },
+    {
+      "slug": "arabica-coffee-beans",
+      "name": "Arabica Coffee Beans"
+    },
+    {
+      "slug": "ground-coffee",
+      "name": "Ground Coffee"
+    },
+    {
+      "slug": "chinigura-rice",
+      "name": "Chinigura Rice"
+    },
+    {
+      "slug": "kataribhog-rice",
+      "name": "Kataribhog Rice"
+    },
+    {
+      "slug": "brown-rice",
+      "name": "Brown Rice"
+    },
+    {
+      "slug": "black-rice",
+      "name": "Black Rice"
+    },
+    {
+      "slug": "whole-wheat-atta",
+      "name": "Whole Wheat Atta"
+    },
+    {
+      "slug": "rice-flour",
+      "name": "Rice Flour"
+    },
+    {
+      "slug": "chickpea-flour",
+      "name": "Chickpea Flour"
+    },
+    {
+      "slug": "masoor-dal",
+      "name": "Masoor Dal"
+    },
+    {
+      "slug": "moong-dal",
+      "name": "Moong Dal"
+    },
+    {
+      "slug": "mango-pickle",
+      "name": "Mango Pickle"
+    },
+    {
+      "slug": "garlic-pickle",
+      "name": "Garlic Pickle"
+    },
+    {
+      "slug": "mixed-pickle",
+      "name": "Mixed Pickle"
+    },
+    {
+      "slug": "organic-moringa-powder",
+      "name": "Organic Moringa Powder"
+    },
+    {
+      "slug": "organic-coconut-sugar",
+      "name": "Organic Coconut Sugar"
+    },
+    {
+      "slug": "certified-quinoa",
+      "name": "Certified Quinoa"
+    },
+    {
+      "slug": "organic-rolled-oats",
+      "name": "Organic Rolled Oats"
+    },
+    {
+      "slug": "apple-cider-vinegar",
+      "name": "Apple Cider Vinegar"
+    },
+    {
+      "slug": "spirulina-powder",
+      "name": "Spirulina Powder"
+    },
+    {
+      "slug": "psyllium-husk",
+      "name": "Psyllium Husk"
+    },
+    {
+      "slug": "beetroot-powder",
+      "name": "Beetroot Powder"
+    }
+  ],
+  "products": [
+    {
+      "sku": "NB000001",
+      "slug": "black-seed-honey-250g",
+      "title": "Black Seed Honey 250g",
+      "product_group_slug": "black-seed-honey",
+      "size_label": "250g",
+      "size_sort_order": 0,
+      "category_slug": "honey",
+      "subcategory_slug": "black-seed-honey",
+      "brand_slug": "padma-organics",
+      "price": 450,
+      "compare_at_price": null,
+      "stock_quantity": 25,
+      "status": "active",
+      "flags": [
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: black seed honey in a 250g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 250g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/black-seed-honey-250g.jpg",
+      "gallery": [
+        "products/black-seed-honey-250g.jpg",
+        "products/black-seed-honey-250g-2.jpg",
+        "products/black-seed-honey-250g-3.jpg",
+        "products/black-seed-honey-250g-4.jpg",
+        "products/black-seed-honey-250g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000002",
+      "slug": "black-seed-honey-500g",
+      "title": "Black Seed Honey 500g",
+      "product_group_slug": "black-seed-honey",
+      "size_label": "500g",
+      "size_sort_order": 1,
+      "category_slug": "honey",
+      "subcategory_slug": "black-seed-honey",
+      "brand_slug": "padma-organics",
+      "price": 800,
+      "compare_at_price": null,
+      "stock_quantity": 38,
+      "status": "active",
+      "flags": [
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: black seed honey in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/black-seed-honey-500g.jpg",
+      "gallery": [
+        "products/black-seed-honey-500g.jpg",
+        "products/black-seed-honey-500g-2.jpg",
+        "products/black-seed-honey-500g-3.jpg",
+        "products/black-seed-honey-500g-4.jpg",
+        "products/black-seed-honey-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000003",
+      "slug": "black-seed-honey-1kg",
+      "title": "Black Seed Honey 1kg",
+      "product_group_slug": "black-seed-honey",
+      "size_label": "1kg",
+      "size_sort_order": 2,
+      "category_slug": "honey",
+      "subcategory_slug": "black-seed-honey",
+      "brand_slug": "padma-organics",
+      "price": 1500,
+      "compare_at_price": 1650,
+      "stock_quantity": 51,
+      "status": "active",
+      "flags": [
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: black seed honey in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/black-seed-honey-1kg.jpg",
+      "gallery": [
+        "products/black-seed-honey-1kg.jpg",
+        "products/black-seed-honey-1kg-2.jpg",
+        "products/black-seed-honey-1kg-3.jpg",
+        "products/black-seed-honey-1kg-4.jpg",
+        "products/black-seed-honey-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000004",
+      "slug": "sundarban-wild-honey-500g",
+      "title": "Sundarban Wild Honey 500g",
+      "product_group_slug": "sundarban-wild-honey",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "honey",
+      "subcategory_slug": "sundarban-honey",
+      "brand_slug": "sundar-farms",
+      "price": 1250,
+      "compare_at_price": 1400,
+      "stock_quantity": 32,
+      "status": "active",
+      "flags": [
+        "best_selling",
+        "offered_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: sundarban wild honey in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/sundarban-wild-honey-500g.jpg",
+      "gallery": [
+        "products/sundarban-wild-honey-500g.jpg",
+        "products/sundarban-wild-honey-500g-2.jpg",
+        "products/sundarban-wild-honey-500g-3.jpg",
+        "products/sundarban-wild-honey-500g-4.jpg",
+        "products/sundarban-wild-honey-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000005",
+      "slug": "sundarban-wild-honey-1kg",
+      "title": "Sundarban Wild Honey 1kg",
+      "product_group_slug": "sundarban-wild-honey",
+      "size_label": "1kg",
+      "size_sort_order": 1,
+      "category_slug": "honey",
+      "subcategory_slug": "sundarban-honey",
+      "brand_slug": "sundar-farms",
+      "price": 2400,
+      "compare_at_price": 2500,
+      "stock_quantity": 45,
+      "status": "active",
+      "flags": [
+        "best_selling",
+        "offered_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: sundarban wild honey in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/sundarban-wild-honey-1kg.jpg",
+      "gallery": [
+        "products/sundarban-wild-honey-1kg.jpg",
+        "products/sundarban-wild-honey-1kg-2.jpg",
+        "products/sundarban-wild-honey-1kg-3.jpg",
+        "products/sundarban-wild-honey-1kg-4.jpg",
+        "products/sundarban-wild-honey-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000006",
+      "slug": "lychee-flower-honey-500g",
+      "title": "Lychee Flower Honey 500g",
+      "product_group_slug": "lychee-flower-honey",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "honey",
+      "subcategory_slug": "lychee-flower-honey",
+      "brand_slug": "padma-organics",
+      "price": 650,
+      "compare_at_price": 750,
+      "stock_quantity": 39,
+      "status": "active",
+      "flags": [
+        "offered_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: lychee flower honey in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/lychee-flower-honey-500g.jpg",
+      "gallery": [
+        "products/lychee-flower-honey-500g.jpg",
+        "products/lychee-flower-honey-500g-2.jpg",
+        "products/lychee-flower-honey-500g-3.jpg",
+        "products/lychee-flower-honey-500g-4.jpg",
+        "products/lychee-flower-honey-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000007",
+      "slug": "lychee-flower-honey-1kg",
+      "title": "Lychee Flower Honey 1kg",
+      "product_group_slug": "lychee-flower-honey",
+      "size_label": "1kg",
+      "size_sort_order": 1,
+      "category_slug": "honey",
+      "subcategory_slug": "lychee-flower-honey",
+      "brand_slug": "padma-organics",
+      "price": 1200,
+      "compare_at_price": null,
+      "stock_quantity": 52,
+      "status": "active",
+      "flags": [
+        "offered_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: lychee flower honey in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/lychee-flower-honey-1kg.jpg",
+      "gallery": [
+        "products/lychee-flower-honey-1kg.jpg",
+        "products/lychee-flower-honey-1kg-2.jpg",
+        "products/lychee-flower-honey-1kg-3.jpg",
+        "products/lychee-flower-honey-1kg-4.jpg",
+        "products/lychee-flower-honey-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000008",
+      "slug": "sidr-honey-250g",
+      "title": "Sidr Honey 250g",
+      "product_group_slug": "sidr-honey",
+      "size_label": "250g",
+      "size_sort_order": 0,
+      "category_slug": "honey",
+      "subcategory_slug": "sidr-honey",
+      "brand_slug": "natural-bazar-select",
+      "price": 1450,
+      "compare_at_price": null,
+      "stock_quantity": 46,
+      "status": "active",
+      "flags": [
+        "trending_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: sidr honey in a 250g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 250g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/sidr-honey-250g.jpg",
+      "gallery": [
+        "products/sidr-honey-250g.jpg",
+        "products/sidr-honey-250g-2.jpg",
+        "products/sidr-honey-250g-3.jpg",
+        "products/sidr-honey-250g-4.jpg",
+        "products/sidr-honey-250g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000009",
+      "slug": "sidr-honey-500g",
+      "title": "Sidr Honey 500g",
+      "product_group_slug": "sidr-honey",
+      "size_label": "500g",
+      "size_sort_order": 1,
+      "category_slug": "honey",
+      "subcategory_slug": "sidr-honey",
+      "brand_slug": "natural-bazar-select",
+      "price": 2750,
+      "compare_at_price": 3000,
+      "stock_quantity": 59,
+      "status": "active",
+      "flags": [
+        "trending_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: sidr honey in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/sidr-honey-500g.jpg",
+      "gallery": [
+        "products/sidr-honey-500g.jpg",
+        "products/sidr-honey-500g-2.jpg",
+        "products/sidr-honey-500g-3.jpg",
+        "products/sidr-honey-500g-4.jpg",
+        "products/sidr-honey-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000010",
+      "slug": "raw-honeycomb-500g",
+      "title": "Raw Honeycomb 500g",
+      "product_group_slug": "raw-honeycomb",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "honey",
+      "subcategory_slug": "honeycomb",
+      "brand_slug": "sundar-farms",
+      "price": 1100,
+      "compare_at_price": null,
+      "stock_quantity": 53,
+      "status": "active",
+      "flags": [
+        "new_arrival"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: raw honeycomb in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/raw-honeycomb-500g.jpg",
+      "gallery": [
+        "products/raw-honeycomb-500g.jpg",
+        "products/raw-honeycomb-500g-2.jpg",
+        "products/raw-honeycomb-500g-3.jpg",
+        "products/raw-honeycomb-500g-4.jpg",
+        "products/raw-honeycomb-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000011",
+      "slug": "honey-sachet-box-20-pcs",
+      "title": "Honey Sachet Box 20 pcs",
+      "product_group_slug": "honey-sachet-box",
+      "size_label": "20 pcs",
+      "size_sort_order": 0,
+      "category_slug": "honey",
+      "subcategory_slug": "honey-sachet-box",
+      "brand_slug": "demo-pantry",
+      "price": 550,
+      "compare_at_price": 650,
+      "stock_quantity": 60,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: honey sachet box in a 20 pcs pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 20 pcs</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/honey-sachet-box-20-pcs.jpg",
+      "gallery": [
+        "products/honey-sachet-box-20-pcs.jpg",
+        "products/honey-sachet-box-20-pcs-2.jpg",
+        "products/honey-sachet-box-20-pcs-3.jpg",
+        "products/honey-sachet-box-20-pcs-4.jpg",
+        "products/honey-sachet-box-20-pcs-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000012",
+      "slug": "crystal-honey-500g",
+      "title": "Crystal Honey 500g",
+      "product_group_slug": "crystal-honey",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "honey",
+      "subcategory_slug": "crystal-honey",
+      "brand_slug": "padma-organics",
+      "price": 900,
+      "compare_at_price": null,
+      "stock_quantity": 67,
+      "status": "active",
+      "flags": [
+        "new_arrival"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: crystal honey in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/crystal-honey-500g.jpg",
+      "gallery": [
+        "products/crystal-honey-500g.jpg",
+        "products/crystal-honey-500g-2.jpg",
+        "products/crystal-honey-500g-3.jpg",
+        "products/crystal-honey-500g-4.jpg",
+        "products/crystal-honey-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000013",
+      "slug": "african-organic-honey-500g",
+      "title": "African Organic Honey 500g",
+      "product_group_slug": "african-organic-honey",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "honey",
+      "subcategory_slug": "african-organic-honey",
+      "brand_slug": "natural-bazar-select",
+      "price": 1350,
+      "compare_at_price": 1500,
+      "stock_quantity": 74,
+      "status": "active",
+      "flags": [
+        "organic_certified"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: african organic honey in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/african-organic-honey-500g.jpg",
+      "gallery": [
+        "products/african-organic-honey-500g.jpg",
+        "products/african-organic-honey-500g-2.jpg",
+        "products/african-organic-honey-500g-3.jpg",
+        "products/african-organic-honey-500g-4.jpg",
+        "products/african-organic-honey-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000014",
+      "slug": "cold-pressed-mustard-oil-500ml",
+      "title": "Cold-Pressed Mustard Oil 500ml",
+      "product_group_slug": "cold-pressed-mustard-oil",
+      "size_label": "500ml",
+      "size_sort_order": 0,
+      "category_slug": "oil-ghee",
+      "subcategory_slug": "mustard-oil",
+      "brand_slug": "gram-harvest",
+      "price": 200,
+      "compare_at_price": 240,
+      "stock_quantity": 81,
+      "status": "active",
+      "flags": [
+        "best_selling",
+        "offered_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: cold-pressed mustard oil in a 500ml pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500ml</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/cold-pressed-mustard-oil-500ml.jpg",
+      "gallery": [
+        "products/cold-pressed-mustard-oil-500ml.jpg",
+        "products/cold-pressed-mustard-oil-500ml-2.jpg",
+        "products/cold-pressed-mustard-oil-500ml-3.jpg",
+        "products/cold-pressed-mustard-oil-500ml-4.jpg",
+        "products/cold-pressed-mustard-oil-500ml-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000015",
+      "slug": "cold-pressed-mustard-oil-1l",
+      "title": "Cold-Pressed Mustard Oil 1L",
+      "product_group_slug": "cold-pressed-mustard-oil",
+      "size_label": "1L",
+      "size_sort_order": 1,
+      "category_slug": "oil-ghee",
+      "subcategory_slug": "mustard-oil",
+      "brand_slug": "gram-harvest",
+      "price": 380,
+      "compare_at_price": 450,
+      "stock_quantity": 94,
+      "status": "active",
+      "flags": [
+        "best_selling",
+        "offered_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: cold-pressed mustard oil in a 1L pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1L</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/cold-pressed-mustard-oil-1l.jpg",
+      "gallery": [
+        "products/cold-pressed-mustard-oil-1l.jpg",
+        "products/cold-pressed-mustard-oil-1l-2.jpg",
+        "products/cold-pressed-mustard-oil-1l-3.jpg",
+        "products/cold-pressed-mustard-oil-1l-4.jpg",
+        "products/cold-pressed-mustard-oil-1l-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000016",
+      "slug": "cold-pressed-mustard-oil-5l",
+      "title": "Cold-Pressed Mustard Oil 5L",
+      "product_group_slug": "cold-pressed-mustard-oil",
+      "size_label": "5L",
+      "size_sort_order": 2,
+      "category_slug": "oil-ghee",
+      "subcategory_slug": "mustard-oil",
+      "brand_slug": "gram-harvest",
+      "price": 1750,
+      "compare_at_price": 2000,
+      "stock_quantity": 27,
+      "status": "active",
+      "flags": [
+        "best_selling",
+        "offered_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: cold-pressed mustard oil in a 5L pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 5L</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/cold-pressed-mustard-oil-5l.jpg",
+      "gallery": [
+        "products/cold-pressed-mustard-oil-5l.jpg",
+        "products/cold-pressed-mustard-oil-5l-2.jpg",
+        "products/cold-pressed-mustard-oil-5l-3.jpg",
+        "products/cold-pressed-mustard-oil-5l-4.jpg",
+        "products/cold-pressed-mustard-oil-5l-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000017",
+      "slug": "gawa-ghee-500g",
+      "title": "Gawa Ghee 500g",
+      "product_group_slug": "gawa-ghee",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "oil-ghee",
+      "subcategory_slug": "ghee",
+      "brand_slug": "mymensingh-dairy",
+      "price": 850,
+      "compare_at_price": 950,
+      "stock_quantity": 88,
+      "status": "active",
+      "flags": [
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: gawa ghee in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/gawa-ghee-500g.jpg",
+      "gallery": [
+        "products/gawa-ghee-500g.jpg",
+        "products/gawa-ghee-500g-2.jpg",
+        "products/gawa-ghee-500g-3.jpg",
+        "products/gawa-ghee-500g-4.jpg",
+        "products/gawa-ghee-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000018",
+      "slug": "gawa-ghee-1kg",
+      "title": "Gawa Ghee 1kg",
+      "product_group_slug": "gawa-ghee",
+      "size_label": "1kg",
+      "size_sort_order": 1,
+      "category_slug": "oil-ghee",
+      "subcategory_slug": "ghee",
+      "brand_slug": "mymensingh-dairy",
+      "price": 1650,
+      "compare_at_price": 1800,
+      "stock_quantity": 21,
+      "status": "active",
+      "flags": [
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: gawa ghee in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": "https://example.invalid/demo-video",
+      "image_path": "products/gawa-ghee-1kg.jpg",
+      "gallery": [
+        "products/gawa-ghee-1kg.jpg",
+        "products/gawa-ghee-1kg-2.jpg",
+        "products/gawa-ghee-1kg-3.jpg",
+        "products/gawa-ghee-1kg-4.jpg",
+        "products/gawa-ghee-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000019",
+      "slug": "virgin-coconut-oil-500ml",
+      "title": "Virgin Coconut Oil 500ml",
+      "product_group_slug": "virgin-coconut-oil",
+      "size_label": "500ml",
+      "size_sort_order": 0,
+      "category_slug": "oil-ghee",
+      "subcategory_slug": "coconut-oil",
+      "brand_slug": "barishal-naturals",
+      "price": 520,
+      "compare_at_price": null,
+      "stock_quantity": 95,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: virgin coconut oil in a 500ml pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500ml</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/virgin-coconut-oil-500ml.jpg",
+      "gallery": [
+        "products/virgin-coconut-oil-500ml.jpg",
+        "products/virgin-coconut-oil-500ml-2.jpg",
+        "products/virgin-coconut-oil-500ml-3.jpg",
+        "products/virgin-coconut-oil-500ml-4.jpg",
+        "products/virgin-coconut-oil-500ml-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000020",
+      "slug": "virgin-coconut-oil-1l",
+      "title": "Virgin Coconut Oil 1L",
+      "product_group_slug": "virgin-coconut-oil",
+      "size_label": "1L",
+      "size_sort_order": 1,
+      "category_slug": "oil-ghee",
+      "subcategory_slug": "coconut-oil",
+      "brand_slug": "barishal-naturals",
+      "price": 980,
+      "compare_at_price": 1100,
+      "stock_quantity": 28,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: virgin coconut oil in a 1L pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1L</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/virgin-coconut-oil-1l.jpg",
+      "gallery": [
+        "products/virgin-coconut-oil-1l.jpg",
+        "products/virgin-coconut-oil-1l-2.jpg",
+        "products/virgin-coconut-oil-1l-3.jpg",
+        "products/virgin-coconut-oil-1l-4.jpg",
+        "products/virgin-coconut-oil-1l-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000021",
+      "slug": "extra-virgin-olive-oil-500ml",
+      "title": "Extra Virgin Olive Oil 500ml",
+      "product_group_slug": "extra-virgin-olive-oil",
+      "size_label": "500ml",
+      "size_sort_order": 0,
+      "category_slug": "oil-ghee",
+      "subcategory_slug": "olive-oil",
+      "brand_slug": "natural-bazar-select",
+      "price": 950,
+      "compare_at_price": 1100,
+      "stock_quantity": 22,
+      "status": "active",
+      "flags": [
+        "trending_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: extra virgin olive oil in a 500ml pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500ml</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/extra-virgin-olive-oil-500ml.jpg",
+      "gallery": [
+        "products/extra-virgin-olive-oil-500ml.jpg",
+        "products/extra-virgin-olive-oil-500ml-2.jpg",
+        "products/extra-virgin-olive-oil-500ml-3.jpg",
+        "products/extra-virgin-olive-oil-500ml-4.jpg",
+        "products/extra-virgin-olive-oil-500ml-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000022",
+      "slug": "extra-virgin-olive-oil-1l",
+      "title": "Extra Virgin Olive Oil 1L",
+      "product_group_slug": "extra-virgin-olive-oil",
+      "size_label": "1L",
+      "size_sort_order": 1,
+      "category_slug": "oil-ghee",
+      "subcategory_slug": "olive-oil",
+      "brand_slug": "natural-bazar-select",
+      "price": 1800,
+      "compare_at_price": null,
+      "stock_quantity": 35,
+      "status": "active",
+      "flags": [
+        "trending_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: extra virgin olive oil in a 1L pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1L</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/extra-virgin-olive-oil-1l.jpg",
+      "gallery": [
+        "products/extra-virgin-olive-oil-1l.jpg",
+        "products/extra-virgin-olive-oil-1l-2.jpg",
+        "products/extra-virgin-olive-oil-1l-3.jpg",
+        "products/extra-virgin-olive-oil-1l-4.jpg",
+        "products/extra-virgin-olive-oil-1l-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000023",
+      "slug": "black-cumin-seed-oil-100ml",
+      "title": "Black Cumin Seed Oil 100ml",
+      "product_group_slug": "black-cumin-seed-oil",
+      "size_label": "100ml",
+      "size_sort_order": 0,
+      "category_slug": "oil-ghee",
+      "subcategory_slug": "cumin-seed-oil",
+      "brand_slug": "padma-organics",
+      "price": 650,
+      "compare_at_price": null,
+      "stock_quantity": 29,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: black cumin seed oil in a 100ml pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 100ml</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/black-cumin-seed-oil-100ml.jpg",
+      "gallery": [
+        "products/black-cumin-seed-oil-100ml.jpg",
+        "products/black-cumin-seed-oil-100ml-2.jpg",
+        "products/black-cumin-seed-oil-100ml-3.jpg",
+        "products/black-cumin-seed-oil-100ml-4.jpg",
+        "products/black-cumin-seed-oil-100ml-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000024",
+      "slug": "black-cumin-seed-oil-250ml",
+      "title": "Black Cumin Seed Oil 250ml",
+      "product_group_slug": "black-cumin-seed-oil",
+      "size_label": "250ml",
+      "size_sort_order": 1,
+      "category_slug": "oil-ghee",
+      "subcategory_slug": "cumin-seed-oil",
+      "brand_slug": "padma-organics",
+      "price": 1450,
+      "compare_at_price": 1600,
+      "stock_quantity": 42,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: black cumin seed oil in a 250ml pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 250ml</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/black-cumin-seed-oil-250ml.jpg",
+      "gallery": [
+        "products/black-cumin-seed-oil-250ml.jpg",
+        "products/black-cumin-seed-oil-250ml-2.jpg",
+        "products/black-cumin-seed-oil-250ml-3.jpg",
+        "products/black-cumin-seed-oil-250ml-4.jpg",
+        "products/black-cumin-seed-oil-250ml-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000025",
+      "slug": "sunflower-cooking-oil-2l",
+      "title": "Sunflower Cooking Oil 2L",
+      "product_group_slug": "sunflower-cooking-oil",
+      "size_label": "2L",
+      "size_sort_order": 0,
+      "category_slug": "oil-ghee",
+      "subcategory_slug": "cooking-oil",
+      "brand_slug": "meghna-foods",
+      "price": 720,
+      "compare_at_price": 800,
+      "stock_quantity": 36,
+      "status": "active",
+      "flags": [
+        "free_delivery"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: sunflower cooking oil in a 2L pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 2L</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/sunflower-cooking-oil-2l.jpg",
+      "gallery": [
+        "products/sunflower-cooking-oil-2l.jpg",
+        "products/sunflower-cooking-oil-2l-2.jpg",
+        "products/sunflower-cooking-oil-2l-3.jpg",
+        "products/sunflower-cooking-oil-2l-4.jpg",
+        "products/sunflower-cooking-oil-2l-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000026",
+      "slug": "sunflower-cooking-oil-5l",
+      "title": "Sunflower Cooking Oil 5L",
+      "product_group_slug": "sunflower-cooking-oil",
+      "size_label": "5L",
+      "size_sort_order": 1,
+      "category_slug": "oil-ghee",
+      "subcategory_slug": "cooking-oil",
+      "brand_slug": "meghna-foods",
+      "price": 1700,
+      "compare_at_price": 1900,
+      "stock_quantity": 49,
+      "status": "active",
+      "flags": [
+        "free_delivery"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: sunflower cooking oil in a 5L pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 5L</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/sunflower-cooking-oil-5l.jpg",
+      "gallery": [
+        "products/sunflower-cooking-oil-5l.jpg",
+        "products/sunflower-cooking-oil-5l-2.jpg",
+        "products/sunflower-cooking-oil-5l-3.jpg",
+        "products/sunflower-cooking-oil-5l-4.jpg",
+        "products/sunflower-cooking-oil-5l-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000027",
+      "slug": "jhola-gurr-500g",
+      "title": "Jhola Gurr 500g",
+      "product_group_slug": "jhola-gurr",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "gurr",
+      "subcategory_slug": null,
+      "brand_slug": "rajshahi-pantry",
+      "price": 180,
+      "compare_at_price": null,
+      "stock_quantity": 43,
+      "status": "active",
+      "flags": [
+        "pre_order",
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: jhola gurr in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/jhola-gurr-500g.jpg",
+      "gallery": [
+        "products/jhola-gurr-500g.jpg",
+        "products/jhola-gurr-500g-2.jpg",
+        "products/jhola-gurr-500g-3.jpg",
+        "products/jhola-gurr-500g-4.jpg",
+        "products/jhola-gurr-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000028",
+      "slug": "jhola-gurr-1kg",
+      "title": "Jhola Gurr 1kg",
+      "product_group_slug": "jhola-gurr",
+      "size_label": "1kg",
+      "size_sort_order": 1,
+      "category_slug": "gurr",
+      "subcategory_slug": null,
+      "brand_slug": "rajshahi-pantry",
+      "price": 340,
+      "compare_at_price": 400,
+      "stock_quantity": 56,
+      "status": "active",
+      "flags": [
+        "pre_order",
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: jhola gurr in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/jhola-gurr-1kg.jpg",
+      "gallery": [
+        "products/jhola-gurr-1kg.jpg",
+        "products/jhola-gurr-1kg-2.jpg",
+        "products/jhola-gurr-1kg-3.jpg",
+        "products/jhola-gurr-1kg-4.jpg",
+        "products/jhola-gurr-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000029",
+      "slug": "jhola-gurr-2kg",
+      "title": "Jhola Gurr 2kg",
+      "product_group_slug": "jhola-gurr",
+      "size_label": "2kg",
+      "size_sort_order": 2,
+      "category_slug": "gurr",
+      "subcategory_slug": null,
+      "brand_slug": "rajshahi-pantry",
+      "price": 650,
+      "compare_at_price": 750,
+      "stock_quantity": 69,
+      "status": "active",
+      "flags": [
+        "pre_order",
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: jhola gurr in a 2kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 2kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/jhola-gurr-2kg.jpg",
+      "gallery": [
+        "products/jhola-gurr-2kg.jpg",
+        "products/jhola-gurr-2kg-2.jpg",
+        "products/jhola-gurr-2kg-3.jpg",
+        "products/jhola-gurr-2kg-4.jpg",
+        "products/jhola-gurr-2kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000030",
+      "slug": "danadar-gurr-1kg",
+      "title": "Danadar Gurr 1kg",
+      "product_group_slug": "danadar-gurr",
+      "size_label": "1kg",
+      "size_sort_order": 0,
+      "category_slug": "gurr",
+      "subcategory_slug": null,
+      "brand_slug": "rajshahi-pantry",
+      "price": 380,
+      "compare_at_price": 450,
+      "stock_quantity": 50,
+      "status": "active",
+      "flags": [
+        "pre_order"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: danadar gurr in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/danadar-gurr-1kg.jpg",
+      "gallery": [
+        "products/danadar-gurr-1kg.jpg",
+        "products/danadar-gurr-1kg-2.jpg",
+        "products/danadar-gurr-1kg-3.jpg",
+        "products/danadar-gurr-1kg-4.jpg",
+        "products/danadar-gurr-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000031",
+      "slug": "danadar-gurr-2kg",
+      "title": "Danadar Gurr 2kg",
+      "product_group_slug": "danadar-gurr",
+      "size_label": "2kg",
+      "size_sort_order": 1,
+      "category_slug": "gurr",
+      "subcategory_slug": null,
+      "brand_slug": "rajshahi-pantry",
+      "price": 720,
+      "compare_at_price": null,
+      "stock_quantity": 63,
+      "status": "active",
+      "flags": [
+        "pre_order"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: danadar gurr in a 2kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 2kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/danadar-gurr-2kg.jpg",
+      "gallery": [
+        "products/danadar-gurr-2kg.jpg",
+        "products/danadar-gurr-2kg-2.jpg",
+        "products/danadar-gurr-2kg-3.jpg",
+        "products/danadar-gurr-2kg-4.jpg",
+        "products/danadar-gurr-2kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000032",
+      "slug": "patali-gurr-1kg",
+      "title": "Patali Gurr 1kg",
+      "product_group_slug": "patali-gurr",
+      "size_label": "1kg",
+      "size_sort_order": 0,
+      "category_slug": "gurr",
+      "subcategory_slug": null,
+      "brand_slug": "gram-harvest",
+      "price": 420,
+      "compare_at_price": null,
+      "stock_quantity": 57,
+      "status": "active",
+      "flags": [
+        "pre_order"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: patali gurr in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/patali-gurr-1kg.jpg",
+      "gallery": [
+        "products/patali-gurr-1kg.jpg",
+        "products/patali-gurr-1kg-2.jpg",
+        "products/patali-gurr-1kg-3.jpg",
+        "products/patali-gurr-1kg-4.jpg",
+        "products/patali-gurr-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000033",
+      "slug": "coconut-gurr-500g",
+      "title": "Coconut Gurr 500g",
+      "product_group_slug": "coconut-gurr",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "gurr",
+      "subcategory_slug": null,
+      "brand_slug": "barishal-naturals",
+      "price": 300,
+      "compare_at_price": 350,
+      "stock_quantity": 64,
+      "status": "active",
+      "flags": [
+        "new_arrival"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: coconut gurr in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/coconut-gurr-500g.jpg",
+      "gallery": [
+        "products/coconut-gurr-500g.jpg",
+        "products/coconut-gurr-500g-2.jpg",
+        "products/coconut-gurr-500g-3.jpg",
+        "products/coconut-gurr-500g-4.jpg",
+        "products/coconut-gurr-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000034",
+      "slug": "ajwa-dates-500g",
+      "title": "Ajwa Dates 500g",
+      "product_group_slug": "ajwa-dates",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "dates",
+      "subcategory_slug": "ajwa-dates",
+      "brand_slug": "rajshahi-pantry",
+      "price": 1100,
+      "compare_at_price": 1300,
+      "stock_quantity": 71,
+      "status": "active",
+      "flags": [
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: ajwa dates in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Imported",
+      "video_url": null,
+      "image_path": "products/ajwa-dates-500g.jpg",
+      "gallery": [
+        "products/ajwa-dates-500g.jpg",
+        "products/ajwa-dates-500g-2.jpg",
+        "products/ajwa-dates-500g-3.jpg",
+        "products/ajwa-dates-500g-4.jpg",
+        "products/ajwa-dates-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000035",
+      "slug": "ajwa-dates-1kg",
+      "title": "Ajwa Dates 1kg",
+      "product_group_slug": "ajwa-dates",
+      "size_label": "1kg",
+      "size_sort_order": 1,
+      "category_slug": "dates",
+      "subcategory_slug": "ajwa-dates",
+      "brand_slug": "rajshahi-pantry",
+      "price": 2100,
+      "compare_at_price": 2400,
+      "stock_quantity": 84,
+      "status": "active",
+      "flags": [
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: ajwa dates in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Imported",
+      "video_url": null,
+      "image_path": "products/ajwa-dates-1kg.jpg",
+      "gallery": [
+        "products/ajwa-dates-1kg.jpg",
+        "products/ajwa-dates-1kg-2.jpg",
+        "products/ajwa-dates-1kg-3.jpg",
+        "products/ajwa-dates-1kg-4.jpg",
+        "products/ajwa-dates-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000036",
+      "slug": "medjool-dates-500g",
+      "title": "Medjool Dates 500g",
+      "product_group_slug": "medjool-dates",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "dates",
+      "subcategory_slug": "medjool-dates",
+      "brand_slug": "natural-bazar-select",
+      "price": 950,
+      "compare_at_price": null,
+      "stock_quantity": 78,
+      "status": "active",
+      "flags": [
+        "trending_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: medjool dates in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Imported",
+      "video_url": null,
+      "image_path": "products/medjool-dates-500g.jpg",
+      "gallery": [
+        "products/medjool-dates-500g.jpg",
+        "products/medjool-dates-500g-2.jpg",
+        "products/medjool-dates-500g-3.jpg",
+        "products/medjool-dates-500g-4.jpg",
+        "products/medjool-dates-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000037",
+      "slug": "medjool-dates-1kg",
+      "title": "Medjool Dates 1kg",
+      "product_group_slug": "medjool-dates",
+      "size_label": "1kg",
+      "size_sort_order": 1,
+      "category_slug": "dates",
+      "subcategory_slug": "medjool-dates",
+      "brand_slug": "natural-bazar-select",
+      "price": 1800,
+      "compare_at_price": 2000,
+      "stock_quantity": 91,
+      "status": "active",
+      "flags": [
+        "trending_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: medjool dates in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Imported",
+      "video_url": null,
+      "image_path": "products/medjool-dates-1kg.jpg",
+      "gallery": [
+        "products/medjool-dates-1kg.jpg",
+        "products/medjool-dates-1kg-2.jpg",
+        "products/medjool-dates-1kg-3.jpg",
+        "products/medjool-dates-1kg-4.jpg",
+        "products/medjool-dates-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000038",
+      "slug": "mabroom-dates-500g",
+      "title": "Mabroom Dates 500g",
+      "product_group_slug": "mabroom-dates",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "dates",
+      "subcategory_slug": "mabroom-dates",
+      "brand_slug": "rajshahi-pantry",
+      "price": 850,
+      "compare_at_price": 950,
+      "stock_quantity": 85,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: mabroom dates in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Imported",
+      "video_url": null,
+      "image_path": "products/mabroom-dates-500g.jpg",
+      "gallery": [
+        "products/mabroom-dates-500g.jpg",
+        "products/mabroom-dates-500g-2.jpg",
+        "products/mabroom-dates-500g-3.jpg",
+        "products/mabroom-dates-500g-4.jpg",
+        "products/mabroom-dates-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000039",
+      "slug": "safawi-dates-500g",
+      "title": "Safawi Dates 500g",
+      "product_group_slug": "safawi-dates",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "dates",
+      "subcategory_slug": "safawi-dates",
+      "brand_slug": "rajshahi-pantry",
+      "price": 800,
+      "compare_at_price": null,
+      "stock_quantity": 92,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: safawi dates in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Imported",
+      "video_url": null,
+      "image_path": "products/safawi-dates-500g.jpg",
+      "gallery": [
+        "products/safawi-dates-500g.jpg",
+        "products/safawi-dates-500g-2.jpg",
+        "products/safawi-dates-500g-3.jpg",
+        "products/safawi-dates-500g-4.jpg",
+        "products/safawi-dates-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000040",
+      "slug": "sukkari-dates-500g",
+      "title": "Sukkari Dates 500g",
+      "product_group_slug": "sukkari-dates",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "dates",
+      "subcategory_slug": "sukkari-dates",
+      "brand_slug": "natural-bazar-select",
+      "price": 750,
+      "compare_at_price": 850,
+      "stock_quantity": 19,
+      "status": "active",
+      "flags": [
+        "offered_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: sukkari dates in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Imported",
+      "video_url": null,
+      "image_path": "products/sukkari-dates-500g.jpg",
+      "gallery": [
+        "products/sukkari-dates-500g.jpg",
+        "products/sukkari-dates-500g-2.jpg",
+        "products/sukkari-dates-500g-3.jpg",
+        "products/sukkari-dates-500g-4.jpg",
+        "products/sukkari-dates-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000041",
+      "slug": "sukkari-dates-1kg",
+      "title": "Sukkari Dates 1kg",
+      "product_group_slug": "sukkari-dates",
+      "size_label": "1kg",
+      "size_sort_order": 1,
+      "category_slug": "dates",
+      "subcategory_slug": "sukkari-dates",
+      "brand_slug": "natural-bazar-select",
+      "price": 1400,
+      "compare_at_price": null,
+      "stock_quantity": 32,
+      "status": "active",
+      "flags": [
+        "offered_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: sukkari dates in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Imported",
+      "video_url": null,
+      "image_path": "products/sukkari-dates-1kg.jpg",
+      "gallery": [
+        "products/sukkari-dates-1kg.jpg",
+        "products/sukkari-dates-1kg-2.jpg",
+        "products/sukkari-dates-1kg-3.jpg",
+        "products/sukkari-dates-1kg-4.jpg",
+        "products/sukkari-dates-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000042",
+      "slug": "date-syrup-350g",
+      "title": "Date Syrup 350g",
+      "product_group_slug": "date-syrup",
+      "size_label": "350g",
+      "size_sort_order": 0,
+      "category_slug": "dates",
+      "subcategory_slug": null,
+      "brand_slug": "demo-pantry",
+      "price": 480,
+      "compare_at_price": 550,
+      "stock_quantity": 26,
+      "status": "active",
+      "flags": [
+        "new_arrival"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: date syrup in a 350g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 350g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Imported",
+      "video_url": null,
+      "image_path": "products/date-syrup-350g.jpg",
+      "gallery": [
+        "products/date-syrup-350g.jpg",
+        "products/date-syrup-350g-2.jpg",
+        "products/date-syrup-350g-3.jpg",
+        "products/date-syrup-350g-4.jpg",
+        "products/date-syrup-350g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000043",
+      "slug": "turmeric-powder-200g",
+      "title": "Turmeric Powder 200g",
+      "product_group_slug": "turmeric-powder",
+      "size_label": "200g",
+      "size_sort_order": 0,
+      "category_slug": "spices",
+      "subcategory_slug": "basic-spices",
+      "brand_slug": "surma-spice",
+      "price": 160,
+      "compare_at_price": 190,
+      "stock_quantity": 33,
+      "status": "active",
+      "flags": [
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: turmeric powder in a 200g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 200g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/turmeric-powder-200g.jpg",
+      "gallery": [
+        "products/turmeric-powder-200g.jpg",
+        "products/turmeric-powder-200g-2.jpg",
+        "products/turmeric-powder-200g-3.jpg",
+        "products/turmeric-powder-200g-4.jpg",
+        "products/turmeric-powder-200g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000044",
+      "slug": "turmeric-powder-500g",
+      "title": "Turmeric Powder 500g",
+      "product_group_slug": "turmeric-powder",
+      "size_label": "500g",
+      "size_sort_order": 1,
+      "category_slug": "spices",
+      "subcategory_slug": "basic-spices",
+      "brand_slug": "surma-spice",
+      "price": 360,
+      "compare_at_price": null,
+      "stock_quantity": 46,
+      "status": "active",
+      "flags": [
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: turmeric powder in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/turmeric-powder-500g.jpg",
+      "gallery": [
+        "products/turmeric-powder-500g.jpg",
+        "products/turmeric-powder-500g-2.jpg",
+        "products/turmeric-powder-500g-3.jpg",
+        "products/turmeric-powder-500g-4.jpg",
+        "products/turmeric-powder-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000045",
+      "slug": "red-chilli-powder-200g",
+      "title": "Red Chilli Powder 200g",
+      "product_group_slug": "red-chilli-powder",
+      "size_label": "200g",
+      "size_sort_order": 0,
+      "category_slug": "spices",
+      "subcategory_slug": "basic-spices",
+      "brand_slug": "surma-spice",
+      "price": 190,
+      "compare_at_price": 220,
+      "stock_quantity": 40,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: red chilli powder in a 200g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 200g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/red-chilli-powder-200g.jpg",
+      "gallery": [
+        "products/red-chilli-powder-200g.jpg",
+        "products/red-chilli-powder-200g-2.jpg",
+        "products/red-chilli-powder-200g-3.jpg",
+        "products/red-chilli-powder-200g-4.jpg",
+        "products/red-chilli-powder-200g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000046",
+      "slug": "whole-cumin-200g",
+      "title": "Whole Cumin 200g",
+      "product_group_slug": "whole-cumin",
+      "size_label": "200g",
+      "size_sort_order": 0,
+      "category_slug": "spices",
+      "subcategory_slug": "whole-spices",
+      "brand_slug": "surma-spice",
+      "price": 280,
+      "compare_at_price": null,
+      "stock_quantity": 47,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: whole cumin in a 200g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 200g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/whole-cumin-200g.jpg",
+      "gallery": [
+        "products/whole-cumin-200g.jpg",
+        "products/whole-cumin-200g-2.jpg",
+        "products/whole-cumin-200g-3.jpg",
+        "products/whole-cumin-200g-4.jpg",
+        "products/whole-cumin-200g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000047",
+      "slug": "coriander-powder-200g",
+      "title": "Coriander Powder 200g",
+      "product_group_slug": "coriander-powder",
+      "size_label": "200g",
+      "size_sort_order": 0,
+      "category_slug": "spices",
+      "subcategory_slug": "basic-spices",
+      "brand_slug": "surma-spice",
+      "price": 150,
+      "compare_at_price": 180,
+      "stock_quantity": 54,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: coriander powder in a 200g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 200g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/coriander-powder-200g.jpg",
+      "gallery": [
+        "products/coriander-powder-200g.jpg",
+        "products/coriander-powder-200g-2.jpg",
+        "products/coriander-powder-200g-3.jpg",
+        "products/coriander-powder-200g-4.jpg",
+        "products/coriander-powder-200g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000048",
+      "slug": "garam-masala-100g",
+      "title": "Garam Masala 100g",
+      "product_group_slug": "garam-masala",
+      "size_label": "100g",
+      "size_sort_order": 0,
+      "category_slug": "spices",
+      "subcategory_slug": "mixed-spices",
+      "brand_slug": "cumilla-kitchen",
+      "price": 220,
+      "compare_at_price": 260,
+      "stock_quantity": 61,
+      "status": "active",
+      "flags": [
+        "trending_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: garam masala in a 100g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 100g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/garam-masala-100g.jpg",
+      "gallery": [
+        "products/garam-masala-100g.jpg",
+        "products/garam-masala-100g-2.jpg",
+        "products/garam-masala-100g-3.jpg",
+        "products/garam-masala-100g-4.jpg",
+        "products/garam-masala-100g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000049",
+      "slug": "garam-masala-200g",
+      "title": "Garam Masala 200g",
+      "product_group_slug": "garam-masala",
+      "size_label": "200g",
+      "size_sort_order": 1,
+      "category_slug": "spices",
+      "subcategory_slug": "mixed-spices",
+      "brand_slug": "cumilla-kitchen",
+      "price": 400,
+      "compare_at_price": null,
+      "stock_quantity": 74,
+      "status": "active",
+      "flags": [
+        "trending_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: garam masala in a 200g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 200g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/garam-masala-200g.jpg",
+      "gallery": [
+        "products/garam-masala-200g.jpg",
+        "products/garam-masala-200g-2.jpg",
+        "products/garam-masala-200g-3.jpg",
+        "products/garam-masala-200g-4.jpg",
+        "products/garam-masala-200g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000050",
+      "slug": "biryani-masala-100g",
+      "title": "Biryani Masala 100g",
+      "product_group_slug": "biryani-masala",
+      "size_label": "100g",
+      "size_sort_order": 0,
+      "category_slug": "spices",
+      "subcategory_slug": "mixed-spices",
+      "brand_slug": "cumilla-kitchen",
+      "price": 240,
+      "compare_at_price": null,
+      "stock_quantity": 68,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: biryani masala in a 100g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 100g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/biryani-masala-100g.jpg",
+      "gallery": [
+        "products/biryani-masala-100g.jpg",
+        "products/biryani-masala-100g-2.jpg",
+        "products/biryani-masala-100g-3.jpg",
+        "products/biryani-masala-100g-4.jpg",
+        "products/biryani-masala-100g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000051",
+      "slug": "black-pepper-100g",
+      "title": "Black Pepper 100g",
+      "product_group_slug": "black-pepper",
+      "size_label": "100g",
+      "size_sort_order": 0,
+      "category_slug": "spices",
+      "subcategory_slug": "whole-spices",
+      "brand_slug": "surma-spice",
+      "price": 260,
+      "compare_at_price": 300,
+      "stock_quantity": 75,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: black pepper in a 100g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 100g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/black-pepper-100g.jpg",
+      "gallery": [
+        "products/black-pepper-100g.jpg",
+        "products/black-pepper-100g-2.jpg",
+        "products/black-pepper-100g-3.jpg",
+        "products/black-pepper-100g-4.jpg",
+        "products/black-pepper-100g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000052",
+      "slug": "green-cardamom-50g",
+      "title": "Green Cardamom 50g",
+      "product_group_slug": "green-cardamom",
+      "size_label": "50g",
+      "size_sort_order": 0,
+      "category_slug": "spices",
+      "subcategory_slug": "whole-spices",
+      "brand_slug": "natural-bazar-select",
+      "price": 420,
+      "compare_at_price": null,
+      "stock_quantity": 82,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: green cardamom in a 50g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 50g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/green-cardamom-50g.jpg",
+      "gallery": [
+        "products/green-cardamom-50g.jpg",
+        "products/green-cardamom-50g-2.jpg",
+        "products/green-cardamom-50g-3.jpg",
+        "products/green-cardamom-50g-4.jpg",
+        "products/green-cardamom-50g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000053",
+      "slug": "cinnamon-sticks-100g",
+      "title": "Cinnamon Sticks 100g",
+      "product_group_slug": "cinnamon-sticks",
+      "size_label": "100g",
+      "size_sort_order": 0,
+      "category_slug": "spices",
+      "subcategory_slug": "whole-spices",
+      "brand_slug": "surma-spice",
+      "price": 180,
+      "compare_at_price": 210,
+      "stock_quantity": 89,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: cinnamon sticks in a 100g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 100g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/cinnamon-sticks-100g.jpg",
+      "gallery": [
+        "products/cinnamon-sticks-100g.jpg",
+        "products/cinnamon-sticks-100g-2.jpg",
+        "products/cinnamon-sticks-100g-3.jpg",
+        "products/cinnamon-sticks-100g-4.jpg",
+        "products/cinnamon-sticks-100g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000054",
+      "slug": "cashew-nut-jumbo-500g",
+      "title": "Cashew Nut Jumbo 500g",
+      "product_group_slug": "cashew-nut-jumbo",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "nuts-seeds",
+      "subcategory_slug": "nuts",
+      "brand_slug": "chattogram-dry-fruits",
+      "price": 1250,
+      "compare_at_price": 1400,
+      "stock_quantity": 96,
+      "status": "active",
+      "flags": [
+        "trending_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: cashew nut jumbo in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/cashew-nut-jumbo-500g.jpg",
+      "gallery": [
+        "products/cashew-nut-jumbo-500g.jpg",
+        "products/cashew-nut-jumbo-500g-2.jpg",
+        "products/cashew-nut-jumbo-500g-3.jpg",
+        "products/cashew-nut-jumbo-500g-4.jpg",
+        "products/cashew-nut-jumbo-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000055",
+      "slug": "cashew-nut-jumbo-1kg",
+      "title": "Cashew Nut Jumbo 1kg",
+      "product_group_slug": "cashew-nut-jumbo",
+      "size_label": "1kg",
+      "size_sort_order": 1,
+      "category_slug": "nuts-seeds",
+      "subcategory_slug": "nuts",
+      "brand_slug": "chattogram-dry-fruits",
+      "price": 2400,
+      "compare_at_price": null,
+      "stock_quantity": 0,
+      "status": "active",
+      "flags": [
+        "trending_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: cashew nut jumbo in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/cashew-nut-jumbo-1kg.jpg",
+      "gallery": [
+        "products/cashew-nut-jumbo-1kg.jpg",
+        "products/cashew-nut-jumbo-1kg-2.jpg",
+        "products/cashew-nut-jumbo-1kg-3.jpg",
+        "products/cashew-nut-jumbo-1kg-4.jpg",
+        "products/cashew-nut-jumbo-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000056",
+      "slug": "almonds-500g",
+      "title": "Almonds 500g",
+      "product_group_slug": "almonds",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "nuts-seeds",
+      "subcategory_slug": "nuts",
+      "brand_slug": "chattogram-dry-fruits",
+      "price": 1050,
+      "compare_at_price": 1200,
+      "stock_quantity": 23,
+      "status": "active",
+      "flags": [
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: almonds in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/almonds-500g.jpg",
+      "gallery": [
+        "products/almonds-500g.jpg",
+        "products/almonds-500g-2.jpg",
+        "products/almonds-500g-3.jpg",
+        "products/almonds-500g-4.jpg",
+        "products/almonds-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000057",
+      "slug": "almonds-1kg",
+      "title": "Almonds 1kg",
+      "product_group_slug": "almonds",
+      "size_label": "1kg",
+      "size_sort_order": 1,
+      "category_slug": "nuts-seeds",
+      "subcategory_slug": "nuts",
+      "brand_slug": "chattogram-dry-fruits",
+      "price": 2000,
+      "compare_at_price": 2200,
+      "stock_quantity": 36,
+      "status": "active",
+      "flags": [
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: almonds in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/almonds-1kg.jpg",
+      "gallery": [
+        "products/almonds-1kg.jpg",
+        "products/almonds-1kg-2.jpg",
+        "products/almonds-1kg-3.jpg",
+        "products/almonds-1kg-4.jpg",
+        "products/almonds-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000058",
+      "slug": "walnuts-500g",
+      "title": "Walnuts 500g",
+      "product_group_slug": "walnuts",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "nuts-seeds",
+      "subcategory_slug": "nuts",
+      "brand_slug": "chattogram-dry-fruits",
+      "price": 1150,
+      "compare_at_price": null,
+      "stock_quantity": 30,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: walnuts in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/walnuts-500g.jpg",
+      "gallery": [
+        "products/walnuts-500g.jpg",
+        "products/walnuts-500g-2.jpg",
+        "products/walnuts-500g-3.jpg",
+        "products/walnuts-500g-4.jpg",
+        "products/walnuts-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000059",
+      "slug": "chia-seeds-250g",
+      "title": "Chia Seeds 250g",
+      "product_group_slug": "chia-seeds",
+      "size_label": "250g",
+      "size_sort_order": 0,
+      "category_slug": "nuts-seeds",
+      "subcategory_slug": "seeds",
+      "brand_slug": "padma-organics",
+      "price": 350,
+      "compare_at_price": 400,
+      "stock_quantity": 37,
+      "status": "active",
+      "flags": [
+        "trending_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: chia seeds in a 250g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 250g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/chia-seeds-250g.jpg",
+      "gallery": [
+        "products/chia-seeds-250g.jpg",
+        "products/chia-seeds-250g-2.jpg",
+        "products/chia-seeds-250g-3.jpg",
+        "products/chia-seeds-250g-4.jpg",
+        "products/chia-seeds-250g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000060",
+      "slug": "chia-seeds-500g",
+      "title": "Chia Seeds 500g",
+      "product_group_slug": "chia-seeds",
+      "size_label": "500g",
+      "size_sort_order": 1,
+      "category_slug": "nuts-seeds",
+      "subcategory_slug": "seeds",
+      "brand_slug": "padma-organics",
+      "price": 650,
+      "compare_at_price": null,
+      "stock_quantity": 50,
+      "status": "active",
+      "flags": [
+        "trending_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: chia seeds in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/chia-seeds-500g.jpg",
+      "gallery": [
+        "products/chia-seeds-500g.jpg",
+        "products/chia-seeds-500g-2.jpg",
+        "products/chia-seeds-500g-3.jpg",
+        "products/chia-seeds-500g-4.jpg",
+        "products/chia-seeds-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000061",
+      "slug": "flax-seeds-500g",
+      "title": "Flax Seeds 500g",
+      "product_group_slug": "flax-seeds",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "nuts-seeds",
+      "subcategory_slug": "seeds",
+      "brand_slug": "padma-organics",
+      "price": 300,
+      "compare_at_price": 350,
+      "stock_quantity": 44,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: flax seeds in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/flax-seeds-500g.jpg",
+      "gallery": [
+        "products/flax-seeds-500g.jpg",
+        "products/flax-seeds-500g-2.jpg",
+        "products/flax-seeds-500g-3.jpg",
+        "products/flax-seeds-500g-4.jpg",
+        "products/flax-seeds-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000062",
+      "slug": "pumpkin-seeds-250g",
+      "title": "Pumpkin Seeds 250g",
+      "product_group_slug": "pumpkin-seeds",
+      "size_label": "250g",
+      "size_sort_order": 0,
+      "category_slug": "nuts-seeds",
+      "subcategory_slug": "seeds",
+      "brand_slug": "demo-pantry",
+      "price": 380,
+      "compare_at_price": null,
+      "stock_quantity": 51,
+      "status": "active",
+      "flags": [
+        "new_arrival"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: pumpkin seeds in a 250g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 250g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/pumpkin-seeds-250g.jpg",
+      "gallery": [
+        "products/pumpkin-seeds-250g.jpg",
+        "products/pumpkin-seeds-250g-2.jpg",
+        "products/pumpkin-seeds-250g-3.jpg",
+        "products/pumpkin-seeds-250g-4.jpg",
+        "products/pumpkin-seeds-250g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000063",
+      "slug": "sylhet-black-tea-400g",
+      "title": "Sylhet Black Tea 400g",
+      "product_group_slug": "sylhet-black-tea",
+      "size_label": "400g",
+      "size_sort_order": 0,
+      "category_slug": "beverage",
+      "subcategory_slug": "tea",
+      "brand_slug": "sylhet-tea-co",
+      "price": 320,
+      "compare_at_price": 380,
+      "stock_quantity": 58,
+      "status": "active",
+      "flags": [
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: sylhet black tea in a 400g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 400g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/sylhet-black-tea-400g.jpg",
+      "gallery": [
+        "products/sylhet-black-tea-400g.jpg",
+        "products/sylhet-black-tea-400g-2.jpg",
+        "products/sylhet-black-tea-400g-3.jpg",
+        "products/sylhet-black-tea-400g-4.jpg",
+        "products/sylhet-black-tea-400g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000064",
+      "slug": "green-tea-200g",
+      "title": "Green Tea 200g",
+      "product_group_slug": "green-tea",
+      "size_label": "200g",
+      "size_sort_order": 0,
+      "category_slug": "beverage",
+      "subcategory_slug": "tea",
+      "brand_slug": "sylhet-tea-co",
+      "price": 380,
+      "compare_at_price": null,
+      "stock_quantity": 65,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: green tea in a 200g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 200g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/green-tea-200g.jpg",
+      "gallery": [
+        "products/green-tea-200g.jpg",
+        "products/green-tea-200g-2.jpg",
+        "products/green-tea-200g-3.jpg",
+        "products/green-tea-200g-4.jpg",
+        "products/green-tea-200g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000065",
+      "slug": "masala-tea-200g",
+      "title": "Masala Tea 200g",
+      "product_group_slug": "masala-tea",
+      "size_label": "200g",
+      "size_sort_order": 0,
+      "category_slug": "beverage",
+      "subcategory_slug": "tea",
+      "brand_slug": "sylhet-tea-co",
+      "price": 350,
+      "compare_at_price": 400,
+      "stock_quantity": 72,
+      "status": "active",
+      "flags": [
+        "new_arrival"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: masala tea in a 200g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 200g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/masala-tea-200g.jpg",
+      "gallery": [
+        "products/masala-tea-200g.jpg",
+        "products/masala-tea-200g-2.jpg",
+        "products/masala-tea-200g-3.jpg",
+        "products/masala-tea-200g-4.jpg",
+        "products/masala-tea-200g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000066",
+      "slug": "arabica-coffee-beans-250g",
+      "title": "Arabica Coffee Beans 250g",
+      "product_group_slug": "arabica-coffee-beans",
+      "size_label": "250g",
+      "size_sort_order": 0,
+      "category_slug": "beverage",
+      "subcategory_slug": "coffee",
+      "brand_slug": "natural-bazar-select",
+      "price": 850,
+      "compare_at_price": 950,
+      "stock_quantity": 79,
+      "status": "active",
+      "flags": [
+        "trending_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: arabica coffee beans in a 250g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 250g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/arabica-coffee-beans-250g.jpg",
+      "gallery": [
+        "products/arabica-coffee-beans-250g.jpg",
+        "products/arabica-coffee-beans-250g-2.jpg",
+        "products/arabica-coffee-beans-250g-3.jpg",
+        "products/arabica-coffee-beans-250g-4.jpg",
+        "products/arabica-coffee-beans-250g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000067",
+      "slug": "ground-coffee-250g",
+      "title": "Ground Coffee 250g",
+      "product_group_slug": "ground-coffee",
+      "size_label": "250g",
+      "size_sort_order": 0,
+      "category_slug": "beverage",
+      "subcategory_slug": "coffee",
+      "brand_slug": "demo-pantry",
+      "price": 650,
+      "compare_at_price": null,
+      "stock_quantity": 86,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: ground coffee in a 250g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 250g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/ground-coffee-250g.jpg",
+      "gallery": [
+        "products/ground-coffee-250g.jpg",
+        "products/ground-coffee-250g-2.jpg",
+        "products/ground-coffee-250g-3.jpg",
+        "products/ground-coffee-250g-4.jpg",
+        "products/ground-coffee-250g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000068",
+      "slug": "chinigura-rice-5kg",
+      "title": "Chinigura Rice 5kg",
+      "product_group_slug": "chinigura-rice",
+      "size_label": "5kg",
+      "size_sort_order": 0,
+      "category_slug": "rice",
+      "subcategory_slug": null,
+      "brand_slug": "rangpur-grains",
+      "price": 850,
+      "compare_at_price": 950,
+      "stock_quantity": 93,
+      "status": "active",
+      "flags": [
+        "best_selling",
+        "free_delivery"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: chinigura rice in a 5kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 5kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/chinigura-rice-5kg.jpg",
+      "gallery": [
+        "products/chinigura-rice-5kg.jpg",
+        "products/chinigura-rice-5kg-2.jpg",
+        "products/chinigura-rice-5kg-3.jpg",
+        "products/chinigura-rice-5kg-4.jpg",
+        "products/chinigura-rice-5kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000069",
+      "slug": "kataribhog-rice-5kg",
+      "title": "Kataribhog Rice 5kg",
+      "product_group_slug": "kataribhog-rice",
+      "size_label": "5kg",
+      "size_sort_order": 0,
+      "category_slug": "rice",
+      "subcategory_slug": null,
+      "brand_slug": "rangpur-grains",
+      "price": 900,
+      "compare_at_price": null,
+      "stock_quantity": 20,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: kataribhog rice in a 5kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 5kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/kataribhog-rice-5kg.jpg",
+      "gallery": [
+        "products/kataribhog-rice-5kg.jpg",
+        "products/kataribhog-rice-5kg-2.jpg",
+        "products/kataribhog-rice-5kg-3.jpg",
+        "products/kataribhog-rice-5kg-4.jpg",
+        "products/kataribhog-rice-5kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000070",
+      "slug": "brown-rice-2kg",
+      "title": "Brown Rice 2kg",
+      "product_group_slug": "brown-rice",
+      "size_label": "2kg",
+      "size_sort_order": 0,
+      "category_slug": "rice",
+      "subcategory_slug": null,
+      "brand_slug": "jamuna-mills",
+      "price": 340,
+      "compare_at_price": 400,
+      "stock_quantity": 27,
+      "status": "active",
+      "flags": [
+        "organic_certified"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: brown rice in a 2kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 2kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/brown-rice-2kg.jpg",
+      "gallery": [
+        "products/brown-rice-2kg.jpg",
+        "products/brown-rice-2kg-2.jpg",
+        "products/brown-rice-2kg-3.jpg",
+        "products/brown-rice-2kg-4.jpg",
+        "products/brown-rice-2kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000071",
+      "slug": "brown-rice-5kg",
+      "title": "Brown Rice 5kg",
+      "product_group_slug": "brown-rice",
+      "size_label": "5kg",
+      "size_sort_order": 1,
+      "category_slug": "rice",
+      "subcategory_slug": null,
+      "brand_slug": "jamuna-mills",
+      "price": 800,
+      "compare_at_price": 900,
+      "stock_quantity": 40,
+      "status": "active",
+      "flags": [
+        "organic_certified"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: brown rice in a 5kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 5kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/brown-rice-5kg.jpg",
+      "gallery": [
+        "products/brown-rice-5kg.jpg",
+        "products/brown-rice-5kg-2.jpg",
+        "products/brown-rice-5kg-3.jpg",
+        "products/brown-rice-5kg-4.jpg",
+        "products/brown-rice-5kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000072",
+      "slug": "black-rice-1kg",
+      "title": "Black Rice 1kg",
+      "product_group_slug": "black-rice",
+      "size_label": "1kg",
+      "size_sort_order": 0,
+      "category_slug": "rice",
+      "subcategory_slug": null,
+      "brand_slug": "natural-bazar-select",
+      "price": 520,
+      "compare_at_price": null,
+      "stock_quantity": 34,
+      "status": "active",
+      "flags": [
+        "new_arrival"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: black rice in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/black-rice-1kg.jpg",
+      "gallery": [
+        "products/black-rice-1kg.jpg",
+        "products/black-rice-1kg-2.jpg",
+        "products/black-rice-1kg-3.jpg",
+        "products/black-rice-1kg-4.jpg",
+        "products/black-rice-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000073",
+      "slug": "whole-wheat-atta-2kg",
+      "title": "Whole Wheat Atta 2kg",
+      "product_group_slug": "whole-wheat-atta",
+      "size_label": "2kg",
+      "size_sort_order": 0,
+      "category_slug": "flours-lentils",
+      "subcategory_slug": "flours",
+      "brand_slug": "jamuna-mills",
+      "price": 180,
+      "compare_at_price": 200,
+      "stock_quantity": 41,
+      "status": "active",
+      "flags": [
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: whole wheat atta in a 2kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 2kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/whole-wheat-atta-2kg.jpg",
+      "gallery": [
+        "products/whole-wheat-atta-2kg.jpg",
+        "products/whole-wheat-atta-2kg-2.jpg",
+        "products/whole-wheat-atta-2kg-3.jpg",
+        "products/whole-wheat-atta-2kg-4.jpg",
+        "products/whole-wheat-atta-2kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000074",
+      "slug": "whole-wheat-atta-5kg",
+      "title": "Whole Wheat Atta 5kg",
+      "product_group_slug": "whole-wheat-atta",
+      "size_label": "5kg",
+      "size_sort_order": 1,
+      "category_slug": "flours-lentils",
+      "subcategory_slug": "flours",
+      "brand_slug": "jamuna-mills",
+      "price": 420,
+      "compare_at_price": 480,
+      "stock_quantity": 54,
+      "status": "active",
+      "flags": [
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: whole wheat atta in a 5kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 5kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/whole-wheat-atta-5kg.jpg",
+      "gallery": [
+        "products/whole-wheat-atta-5kg.jpg",
+        "products/whole-wheat-atta-5kg-2.jpg",
+        "products/whole-wheat-atta-5kg-3.jpg",
+        "products/whole-wheat-atta-5kg-4.jpg",
+        "products/whole-wheat-atta-5kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000075",
+      "slug": "rice-flour-1kg",
+      "title": "Rice Flour 1kg",
+      "product_group_slug": "rice-flour",
+      "size_label": "1kg",
+      "size_sort_order": 0,
+      "category_slug": "flours-lentils",
+      "subcategory_slug": "flours",
+      "brand_slug": "jamuna-mills",
+      "price": 120,
+      "compare_at_price": null,
+      "stock_quantity": 48,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: rice flour in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/rice-flour-1kg.jpg",
+      "gallery": [
+        "products/rice-flour-1kg.jpg",
+        "products/rice-flour-1kg-2.jpg",
+        "products/rice-flour-1kg-3.jpg",
+        "products/rice-flour-1kg-4.jpg",
+        "products/rice-flour-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000076",
+      "slug": "chickpea-flour-1kg",
+      "title": "Chickpea Flour 1kg",
+      "product_group_slug": "chickpea-flour",
+      "size_label": "1kg",
+      "size_sort_order": 0,
+      "category_slug": "flours-lentils",
+      "subcategory_slug": "flours",
+      "brand_slug": "jamuna-mills",
+      "price": 220,
+      "compare_at_price": 250,
+      "stock_quantity": 55,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: chickpea flour in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/chickpea-flour-1kg.jpg",
+      "gallery": [
+        "products/chickpea-flour-1kg.jpg",
+        "products/chickpea-flour-1kg-2.jpg",
+        "products/chickpea-flour-1kg-3.jpg",
+        "products/chickpea-flour-1kg-4.jpg",
+        "products/chickpea-flour-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000077",
+      "slug": "masoor-dal-1kg",
+      "title": "Masoor Dal 1kg",
+      "product_group_slug": "masoor-dal",
+      "size_label": "1kg",
+      "size_sort_order": 0,
+      "category_slug": "flours-lentils",
+      "subcategory_slug": "lentils",
+      "brand_slug": "rangpur-grains",
+      "price": 160,
+      "compare_at_price": 180,
+      "stock_quantity": 62,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: masoor dal in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/masoor-dal-1kg.jpg",
+      "gallery": [
+        "products/masoor-dal-1kg.jpg",
+        "products/masoor-dal-1kg-2.jpg",
+        "products/masoor-dal-1kg-3.jpg",
+        "products/masoor-dal-1kg-4.jpg",
+        "products/masoor-dal-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000078",
+      "slug": "masoor-dal-2kg",
+      "title": "Masoor Dal 2kg",
+      "product_group_slug": "masoor-dal",
+      "size_label": "2kg",
+      "size_sort_order": 1,
+      "category_slug": "flours-lentils",
+      "subcategory_slug": "lentils",
+      "brand_slug": "rangpur-grains",
+      "price": 300,
+      "compare_at_price": null,
+      "stock_quantity": 75,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: masoor dal in a 2kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 2kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/masoor-dal-2kg.jpg",
+      "gallery": [
+        "products/masoor-dal-2kg.jpg",
+        "products/masoor-dal-2kg-2.jpg",
+        "products/masoor-dal-2kg-3.jpg",
+        "products/masoor-dal-2kg-4.jpg",
+        "products/masoor-dal-2kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000079",
+      "slug": "moong-dal-1kg",
+      "title": "Moong Dal 1kg",
+      "product_group_slug": "moong-dal",
+      "size_label": "1kg",
+      "size_sort_order": 0,
+      "category_slug": "flours-lentils",
+      "subcategory_slug": "lentils",
+      "brand_slug": "rangpur-grains",
+      "price": 190,
+      "compare_at_price": 220,
+      "stock_quantity": 69,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: moong dal in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/moong-dal-1kg.jpg",
+      "gallery": [
+        "products/moong-dal-1kg.jpg",
+        "products/moong-dal-1kg-2.jpg",
+        "products/moong-dal-1kg-3.jpg",
+        "products/moong-dal-1kg-4.jpg",
+        "products/moong-dal-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000080",
+      "slug": "mango-pickle-400g",
+      "title": "Mango Pickle 400g",
+      "product_group_slug": "mango-pickle",
+      "size_label": "400g",
+      "size_sort_order": 0,
+      "category_slug": "pickle",
+      "subcategory_slug": null,
+      "brand_slug": "cumilla-kitchen",
+      "price": 280,
+      "compare_at_price": 320,
+      "stock_quantity": 76,
+      "status": "active",
+      "flags": [
+        "best_selling"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: mango pickle in a 400g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 400g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/mango-pickle-400g.jpg",
+      "gallery": [
+        "products/mango-pickle-400g.jpg",
+        "products/mango-pickle-400g-2.jpg",
+        "products/mango-pickle-400g-3.jpg",
+        "products/mango-pickle-400g-4.jpg",
+        "products/mango-pickle-400g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000081",
+      "slug": "garlic-pickle-400g",
+      "title": "Garlic Pickle 400g",
+      "product_group_slug": "garlic-pickle",
+      "size_label": "400g",
+      "size_sort_order": 0,
+      "category_slug": "pickle",
+      "subcategory_slug": null,
+      "brand_slug": "cumilla-kitchen",
+      "price": 320,
+      "compare_at_price": null,
+      "stock_quantity": 83,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: garlic pickle in a 400g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 400g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/garlic-pickle-400g.jpg",
+      "gallery": [
+        "products/garlic-pickle-400g.jpg",
+        "products/garlic-pickle-400g-2.jpg",
+        "products/garlic-pickle-400g-3.jpg",
+        "products/garlic-pickle-400g-4.jpg",
+        "products/garlic-pickle-400g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000082",
+      "slug": "mixed-pickle-400g",
+      "title": "Mixed Pickle 400g",
+      "product_group_slug": "mixed-pickle",
+      "size_label": "400g",
+      "size_sort_order": 0,
+      "category_slug": "pickle",
+      "subcategory_slug": null,
+      "brand_slug": "cumilla-kitchen",
+      "price": 300,
+      "compare_at_price": 350,
+      "stock_quantity": 90,
+      "status": "active",
+      "flags": [
+        "new_arrival"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: mixed pickle in a 400g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 400g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/mixed-pickle-400g.jpg",
+      "gallery": [
+        "products/mixed-pickle-400g.jpg",
+        "products/mixed-pickle-400g-2.jpg",
+        "products/mixed-pickle-400g-3.jpg",
+        "products/mixed-pickle-400g-4.jpg",
+        "products/mixed-pickle-400g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000083",
+      "slug": "organic-moringa-powder-200g",
+      "title": "Organic Moringa Powder 200g",
+      "product_group_slug": "organic-moringa-powder",
+      "size_label": "200g",
+      "size_sort_order": 0,
+      "category_slug": "organic-certified",
+      "subcategory_slug": null,
+      "brand_slug": "padma-organics",
+      "price": 450,
+      "compare_at_price": 520,
+      "stock_quantity": 97,
+      "status": "active",
+      "flags": [
+        "organic_certified",
+        "trending_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: organic moringa powder in a 200g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 200g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/organic-moringa-powder-200g.jpg",
+      "gallery": [
+        "products/organic-moringa-powder-200g.jpg",
+        "products/organic-moringa-powder-200g-2.jpg",
+        "products/organic-moringa-powder-200g-3.jpg",
+        "products/organic-moringa-powder-200g-4.jpg",
+        "products/organic-moringa-powder-200g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000084",
+      "slug": "organic-coconut-sugar-500g",
+      "title": "Organic Coconut Sugar 500g",
+      "product_group_slug": "organic-coconut-sugar",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "organic-certified",
+      "subcategory_slug": null,
+      "brand_slug": "barishal-naturals",
+      "price": 480,
+      "compare_at_price": null,
+      "stock_quantity": 24,
+      "status": "active",
+      "flags": [
+        "organic_certified"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: organic coconut sugar in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/organic-coconut-sugar-500g.jpg",
+      "gallery": [
+        "products/organic-coconut-sugar-500g.jpg",
+        "products/organic-coconut-sugar-500g-2.jpg",
+        "products/organic-coconut-sugar-500g-3.jpg",
+        "products/organic-coconut-sugar-500g-4.jpg",
+        "products/organic-coconut-sugar-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000085",
+      "slug": "certified-quinoa-500g",
+      "title": "Certified Quinoa 500g",
+      "product_group_slug": "certified-quinoa",
+      "size_label": "500g",
+      "size_sort_order": 0,
+      "category_slug": "organic-certified",
+      "subcategory_slug": null,
+      "brand_slug": "natural-bazar-select",
+      "price": 650,
+      "compare_at_price": 750,
+      "stock_quantity": 31,
+      "status": "active",
+      "flags": [
+        "organic_certified"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: certified quinoa in a 500g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/certified-quinoa-500g.jpg",
+      "gallery": [
+        "products/certified-quinoa-500g.jpg",
+        "products/certified-quinoa-500g-2.jpg",
+        "products/certified-quinoa-500g-3.jpg",
+        "products/certified-quinoa-500g-4.jpg",
+        "products/certified-quinoa-500g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000086",
+      "slug": "organic-rolled-oats-1kg",
+      "title": "Organic Rolled Oats 1kg",
+      "product_group_slug": "organic-rolled-oats",
+      "size_label": "1kg",
+      "size_sort_order": 0,
+      "category_slug": "organic-certified",
+      "subcategory_slug": null,
+      "brand_slug": "demo-pantry",
+      "price": 550,
+      "compare_at_price": 620,
+      "stock_quantity": 38,
+      "status": "active",
+      "flags": [
+        "organic_certified"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: organic rolled oats in a 1kg pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 1kg</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/organic-rolled-oats-1kg.jpg",
+      "gallery": [
+        "products/organic-rolled-oats-1kg.jpg",
+        "products/organic-rolled-oats-1kg-2.jpg",
+        "products/organic-rolled-oats-1kg-3.jpg",
+        "products/organic-rolled-oats-1kg-4.jpg",
+        "products/organic-rolled-oats-1kg-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000087",
+      "slug": "apple-cider-vinegar-500ml",
+      "title": "Apple Cider Vinegar 500ml",
+      "product_group_slug": "apple-cider-vinegar",
+      "size_label": "500ml",
+      "size_sort_order": 0,
+      "category_slug": "functional-food",
+      "subcategory_slug": "organic",
+      "brand_slug": "padma-organics",
+      "price": 580,
+      "compare_at_price": 650,
+      "stock_quantity": 45,
+      "status": "active",
+      "flags": [
+        "trending_items"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: apple cider vinegar in a 500ml pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 500ml</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/apple-cider-vinegar-500ml.jpg",
+      "gallery": [
+        "products/apple-cider-vinegar-500ml.jpg",
+        "products/apple-cider-vinegar-500ml-2.jpg",
+        "products/apple-cider-vinegar-500ml-3.jpg",
+        "products/apple-cider-vinegar-500ml-4.jpg",
+        "products/apple-cider-vinegar-500ml-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000088",
+      "slug": "spirulina-powder-200g",
+      "title": "Spirulina Powder 200g",
+      "product_group_slug": "spirulina-powder",
+      "size_label": "200g",
+      "size_sort_order": 0,
+      "category_slug": "functional-food",
+      "subcategory_slug": "certified",
+      "brand_slug": "natural-bazar-select",
+      "price": 950,
+      "compare_at_price": 1100,
+      "stock_quantity": 52,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: spirulina powder in a 200g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 200g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/spirulina-powder-200g.jpg",
+      "gallery": [
+        "products/spirulina-powder-200g.jpg",
+        "products/spirulina-powder-200g-2.jpg",
+        "products/spirulina-powder-200g-3.jpg",
+        "products/spirulina-powder-200g-4.jpg",
+        "products/spirulina-powder-200g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000089",
+      "slug": "psyllium-husk-250g",
+      "title": "Psyllium Husk 250g",
+      "product_group_slug": "psyllium-husk",
+      "size_label": "250g",
+      "size_sort_order": 0,
+      "category_slug": "functional-food",
+      "subcategory_slug": "organic",
+      "brand_slug": "demo-pantry",
+      "price": 420,
+      "compare_at_price": null,
+      "stock_quantity": 59,
+      "status": "active",
+      "flags": [],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: psyllium husk in a 250g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 250g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/psyllium-husk-250g.jpg",
+      "gallery": [
+        "products/psyllium-husk-250g.jpg",
+        "products/psyllium-husk-250g-2.jpg",
+        "products/psyllium-husk-250g-3.jpg",
+        "products/psyllium-husk-250g-4.jpg",
+        "products/psyllium-husk-250g-5.jpg"
+      ]
+    },
+    {
+      "sku": "NB000090",
+      "slug": "beetroot-powder-200g",
+      "title": "Beetroot Powder 200g",
+      "product_group_slug": "beetroot-powder",
+      "size_label": "200g",
+      "size_sort_order": 0,
+      "category_slug": "functional-food",
+      "subcategory_slug": "organic",
+      "brand_slug": "padma-organics",
+      "price": 380,
+      "compare_at_price": 440,
+      "stock_quantity": 66,
+      "status": "active",
+      "flags": [
+        "new_arrival"
+      ],
+      "description_html": "<h3>Product Details</h3><p>Demo catalog item: beetroot powder in a 200g pack, packed for everyday kitchen use. Store in a cool, dry place away from direct sunlight and keep the pack sealed after opening.</p><ul><li>Pack size: 200g</li><li>Check the seal before use</li><li>Use within the date printed on the pack</li></ul>",
+      "country_of_origin": "Bangladesh",
+      "video_url": null,
+      "image_path": "products/beetroot-powder-200g.jpg",
+      "gallery": [
+        "products/beetroot-powder-200g.jpg",
+        "products/beetroot-powder-200g-2.jpg",
+        "products/beetroot-powder-200g-3.jpg",
+        "products/beetroot-powder-200g-4.jpg",
+        "products/beetroot-powder-200g-5.jpg"
+      ]
+    }
+  ],
+  "combos": [
+    {
+      "sku": "NBC00001",
+      "slug": "danadar-gurr-family-pack",
+      "title": "Danadar Gurr Family Pack",
+      "category_slug": "gurr",
+      "price": 1020,
+      "compare_at_price": 1140,
+      "image_path": "combos/danadar-gurr-family-pack.jpg",
+      "status": "active",
+      "sort_order": 1,
+      "description_html": "<p>Demo bundle: danadar gurr family pack, priced as one pack.</p>",
+      "items": [
+        {
+          "product_slug": "danadar-gurr-1kg",
+          "quantity": 3,
+          "sort_order": 1
+        }
+      ]
+    },
+    {
+      "sku": "NBC00002",
+      "slug": "ghee-and-gurr-winter-combo",
+      "title": "Ghee and Gurr Winter Combo",
+      "category_slug": "gurr",
+      "price": 1570,
+      "compare_at_price": 1750,
+      "image_path": "combos/ghee-and-gurr-winter-combo.jpg",
+      "status": "active",
+      "sort_order": 2,
+      "description_html": "<p>Demo bundle: ghee and gurr winter combo, priced as one pack.</p>",
+      "items": [
+        {
+          "product_slug": "gawa-ghee-500g",
+          "quantity": 1,
+          "sort_order": 1
+        },
+        {
+          "product_slug": "jhola-gurr-1kg",
+          "quantity": 1,
+          "sort_order": 2
+        },
+        {
+          "product_slug": "danadar-gurr-1kg",
+          "quantity": 1,
+          "sort_order": 3
+        }
+      ]
+    },
+    {
+      "sku": "NBC00003",
+      "slug": "honey-tasting-combo",
+      "title": "Honey Tasting Combo",
+      "category_slug": "honey",
+      "price": 2450,
+      "compare_at_price": 2750,
+      "image_path": "combos/honey-tasting-combo.jpg",
+      "status": "active",
+      "sort_order": 3,
+      "description_html": "<p>Demo bundle: honey tasting combo, priced as one pack.</p>",
+      "items": [
+        {
+          "product_slug": "black-seed-honey-500g",
+          "quantity": 1,
+          "sort_order": 1
+        },
+        {
+          "product_slug": "lychee-flower-honey-500g",
+          "quantity": 1,
+          "sort_order": 2
+        },
+        {
+          "product_slug": "crystal-honey-500g",
+          "quantity": 1,
+          "sort_order": 3
+        }
+      ]
+    },
+    {
+      "sku": "NBC00004",
+      "slug": "mustard-oil-saver-combo",
+      "title": "Mustard Oil Saver Combo",
+      "category_slug": "oil-ghee",
+      "price": 1050,
+      "compare_at_price": 1220,
+      "image_path": "combos/mustard-oil-saver-combo.jpg",
+      "status": "active",
+      "sort_order": 4,
+      "description_html": "<p>Demo bundle: mustard oil saver combo, priced as one pack.</p>",
+      "items": [
+        {
+          "product_slug": "cold-pressed-mustard-oil-1l",
+          "quantity": 2,
+          "sort_order": 1
+        },
+        {
+          "product_slug": "cold-pressed-mustard-oil-500ml",
+          "quantity": 1,
+          "sort_order": 2
+        }
+      ]
+    },
+    {
+      "sku": "NBC00005",
+      "slug": "ramadan-dates-combo",
+      "title": "Ramadan Dates Combo",
+      "category_slug": "dates",
+      "price": 2850,
+      "compare_at_price": 3200,
+      "image_path": "combos/ramadan-dates-combo.jpg",
+      "status": "active",
+      "sort_order": 5,
+      "description_html": "<p>Demo bundle: ramadan dates combo, priced as one pack.</p>",
+      "items": [
+        {
+          "product_slug": "ajwa-dates-500g",
+          "quantity": 1,
+          "sort_order": 1
+        },
+        {
+          "product_slug": "medjool-dates-500g",
+          "quantity": 1,
+          "sort_order": 2
+        },
+        {
+          "product_slug": "sukkari-dates-500g",
+          "quantity": 1,
+          "sort_order": 3
+        }
+      ]
+    },
+    {
+      "sku": "NBC00006",
+      "slug": "daily-spice-box",
+      "title": "Daily Spice Box",
+      "category_slug": "spices",
+      "price": 890,
+      "compare_at_price": 1040,
+      "image_path": "combos/daily-spice-box.jpg",
+      "status": "active",
+      "sort_order": 6,
+      "description_html": "<p>Demo bundle: daily spice box, priced as one pack.</p>",
+      "items": [
+        {
+          "product_slug": "turmeric-powder-200g",
+          "quantity": 1,
+          "sort_order": 1
+        },
+        {
+          "product_slug": "red-chilli-powder-200g",
+          "quantity": 1,
+          "sort_order": 2
+        },
+        {
+          "product_slug": "coriander-powder-200g",
+          "quantity": 1,
+          "sort_order": 3
+        },
+        {
+          "product_slug": "garam-masala-100g",
+          "quantity": 1,
+          "sort_order": 4
+        }
+      ]
+    },
+    {
+      "sku": "NBC00007",
+      "slug": "nuts-and-seeds-combo",
+      "title": "Nuts and Seeds Combo",
+      "category_slug": "nuts-seeds",
+      "price": 2150,
+      "compare_at_price": 2400,
+      "image_path": "combos/nuts-and-seeds-combo.jpg",
+      "status": "active",
+      "sort_order": 7,
+      "description_html": "<p>Demo bundle: nuts and seeds combo, priced as one pack.</p>",
+      "items": [
+        {
+          "product_slug": "almonds-500g",
+          "quantity": 1,
+          "sort_order": 1
+        },
+        {
+          "product_slug": "walnuts-500g",
+          "quantity": 1,
+          "sort_order": 2
+        },
+        {
+          "product_slug": "chia-seeds-250g",
+          "quantity": 1,
+          "sort_order": 3
+        }
+      ]
+    },
+    {
+      "sku": "NBC00008",
+      "slug": "breakfast-pantry-combo",
+      "title": "Breakfast Pantry Combo",
+      "category_slug": null,
+      "price": 1450,
+      "compare_at_price": 1650,
+      "image_path": "combos/breakfast-pantry-combo.jpg",
+      "status": "active",
+      "sort_order": 8,
+      "description_html": "<p>Demo bundle: breakfast pantry combo, priced as one pack.</p>",
+      "items": [
+        {
+          "product_slug": "organic-rolled-oats-1kg",
+          "quantity": 1,
+          "sort_order": 1
+        },
+        {
+          "product_slug": "black-seed-honey-500g",
+          "quantity": 1,
+          "sort_order": 2
+        },
+        {
+          "product_slug": "chia-seeds-250g",
+          "quantity": 1,
+          "sort_order": 3
+        }
+      ]
+    },
+    {
+      "sku": "NBC00009",
+      "slug": "rice-and-dal-family-combo",
+      "title": "Rice and Dal Family Combo",
+      "category_slug": "rice",
+      "price": 1550,
+      "compare_at_price": 1750,
+      "image_path": "combos/rice-and-dal-family-combo.jpg",
+      "status": "active",
+      "sort_order": 9,
+      "description_html": "<p>Demo bundle: rice and dal family combo, priced as one pack.</p>",
+      "items": [
+        {
+          "product_slug": "chinigura-rice-5kg",
+          "quantity": 1,
+          "sort_order": 1
+        },
+        {
+          "product_slug": "masoor-dal-2kg",
+          "quantity": 1,
+          "sort_order": 2
+        },
+        {
+          "product_slug": "moong-dal-1kg",
+          "quantity": 1,
+          "sort_order": 3
+        }
+      ]
+    },
+    {
+      "sku": "NBC00010",
+      "slug": "tea-time-combo",
+      "title": "Tea Time Combo",
+      "category_slug": "beverage",
+      "price": 980,
+      "compare_at_price": 1110,
+      "image_path": "combos/tea-time-combo.jpg",
+      "status": "active",
+      "sort_order": 10,
+      "description_html": "<p>Demo bundle: tea time combo, priced as one pack.</p>",
+      "items": [
+        {
+          "product_slug": "sylhet-black-tea-400g",
+          "quantity": 1,
+          "sort_order": 1
+        },
+        {
+          "product_slug": "masala-tea-200g",
+          "quantity": 1,
+          "sort_order": 2
+        },
+        {
+          "product_slug": "honey-sachet-box-20-pcs",
+          "quantity": 1,
+          "sort_order": 3
+        }
+      ]
+    }
+  ],
+  "home_sections": [
+    {
+      "key": "hero",
+      "section_type": "hero",
+      "title": null,
+      "heading_align": "left",
+      "item_limit": 5,
+      "category_slug": null,
+      "flag": null,
+      "view_all_url": null,
+      "background": null,
+      "sort_order": 1,
+      "config": {}
+    },
+    {
+      "key": "featured-categories",
+      "section_type": "categories",
+      "title": "Featured Categories",
+      "heading_align": "center",
+      "item_limit": 11,
+      "category_slug": null,
+      "flag": null,
+      "view_all_url": null,
+      "background": null,
+      "sort_order": 2,
+      "config": {}
+    },
+    {
+      "key": "top-selling",
+      "section_type": "top_selling",
+      "title": "Top Selling Products",
+      "heading_align": "left",
+      "item_limit": 4,
+      "category_slug": null,
+      "flag": "best_selling",
+      "view_all_url": null,
+      "background": null,
+      "sort_order": 3,
+      "config": {}
+    },
+    {
+      "key": "our-brands",
+      "section_type": "brands",
+      "title": "Our Brands",
+      "heading_align": "left",
+      "item_limit": 16,
+      "category_slug": null,
+      "flag": null,
+      "view_all_url": "/all-brands",
+      "background": null,
+      "sort_order": 4,
+      "config": {}
+    },
+    {
+      "key": "all-natural-honey",
+      "section_type": "product_carousel",
+      "title": "All Natural Honey",
+      "heading_align": "left",
+      "item_limit": 10,
+      "category_slug": "honey",
+      "flag": null,
+      "view_all_url": "/collections/honey",
+      "background": null,
+      "sort_order": 5,
+      "config": {}
+    },
+    {
+      "key": "exclusive-combo-deals",
+      "section_type": "combos",
+      "title": "Exclusive Combo Deals",
+      "heading_align": "left",
+      "item_limit": 10,
+      "category_slug": null,
+      "flag": null,
+      "view_all_url": "/combos",
+      "background": "cream",
+      "sort_order": 6,
+      "config": {}
+    },
+    {
+      "key": "premium-dates",
+      "section_type": "product_carousel",
+      "title": "Premium Dates Collection",
+      "heading_align": "left",
+      "item_limit": 10,
+      "category_slug": "dates",
+      "flag": null,
+      "view_all_url": "/collections/dates",
+      "background": null,
+      "sort_order": 7,
+      "config": {}
+    },
+    {
+      "key": "home-banner",
+      "section_type": "banner",
+      "title": null,
+      "heading_align": "left",
+      "item_limit": 1,
+      "category_slug": null,
+      "flag": null,
+      "view_all_url": null,
+      "background": null,
+      "sort_order": 8,
+      "config": {}
+    },
+    {
+      "key": "cooking-essentials",
+      "section_type": "product_carousel",
+      "title": "Cooking Essentials",
+      "heading_align": "left",
+      "item_limit": 10,
+      "category_slug": "oil-ghee",
+      "flag": null,
+      "view_all_url": "/collections/oil-ghee",
+      "background": null,
+      "sort_order": 9,
+      "config": {}
+    },
+    {
+      "key": "organic-certified",
+      "section_type": "product_carousel",
+      "title": "Organic Certified Products",
+      "heading_align": "left",
+      "item_limit": 10,
+      "category_slug": "organic-certified",
+      "flag": "organic_certified",
+      "view_all_url": "/collections/organic-certified",
+      "background": null,
+      "sort_order": 10,
+      "config": {}
+    },
+    {
+      "key": "just-for-you",
+      "section_type": "product_grid",
+      "title": "Just For You",
+      "heading_align": "center",
+      "item_limit": 10,
+      "category_slug": null,
+      "flag": null,
+      "view_all_url": "/collections/offer-zone",
+      "background": null,
+      "sort_order": 11,
+      "config": {
+        "load_more_step": 10
+      }
+    },
+    {
+      "key": "testimonials",
+      "section_type": "testimonials",
+      "title": "What Our Happy Customers Say",
+      "heading_align": "center",
+      "item_limit": 5,
+      "category_slug": null,
+      "flag": null,
+      "view_all_url": null,
+      "background": null,
+      "sort_order": 12,
+      "config": {}
+    }
+  ],
+  "banners": [
+    {
+      "placement": "hero",
+      "title": "Demo campaign 1",
+      "title_bn": "খাঁটি মধু, ঘরে বসে",
+      "image_path": "banners/hero-1.jpg",
+      "link_url": "/collections/honey",
+      "sort_order": 1
+    },
+    {
+      "placement": "hero",
+      "title": "Demo campaign 2",
+      "title_bn": "সরিষার তেলে ছাড়",
+      "image_path": "banners/hero-2.jpg",
+      "link_url": "/collections/oil-ghee",
+      "sort_order": 2
+    },
+    {
+      "placement": "hero",
+      "title": "Demo campaign 3",
+      "title_bn": "খেজুরের নতুন সংগ্রহ",
+      "image_path": "banners/hero-3.jpg",
+      "link_url": "/collections/dates",
+      "sort_order": 3
+    },
+    {
+      "placement": "hero",
+      "title": "Demo campaign 4",
+      "title_bn": "শীতের গুড় প্রি-অর্ডার",
+      "image_path": "banners/hero-4.jpg",
+      "link_url": "/collections/gurr",
+      "sort_order": 4
+    },
+    {
+      "placement": "hero",
+      "title": "Demo campaign 5",
+      "title_bn": "মশলার প্যাক অফার",
+      "image_path": "banners/hero-5.jpg",
+      "link_url": "/collections/spices",
+      "sort_order": 5
+    },
+    {
+      "placement": "hero_side",
+      "title": "Gurr pre-order",
+      "title_bn": "গুড় প্রি-অর্ডার",
+      "image_path": "banners/hero-side-preorder.jpg",
+      "link_url": "/collections/gurr",
+      "sort_order": 1
+    },
+    {
+      "placement": "home_full_width",
+      "title": "Pantry essentials",
+      "title_bn": "প্রতিদিনের বাজার",
+      "image_path": "banners/home-full-width.jpg",
+      "link_url": "/collections/offer-zone",
+      "sort_order": 1
+    }
+  ],
+  "districts": [
+    {
+      "name": "Dhaka",
+      "delivery_charge": 70,
+      "sort_order": 1,
+      "thanas": [
+        "Mirpur",
+        "Uttara",
+        "Dhanmondi",
+        "Banani",
+        "Gulshan",
+        "Mohammadpur",
+        "Badda",
+        "Rampura",
+        "Jatrabari",
+        "Savar",
+        "Keraniganj",
+        "Lalbagh"
+      ]
+    },
+    {
+      "name": "Chattogram",
+      "delivery_charge": 70,
+      "sort_order": 2,
+      "thanas": [
+        "Kotwali",
+        "Panchlaish",
+        "Halishahar",
+        "Anwara",
+        "Boalkhali",
+        "Patiya",
+        "Sitakunda",
+        "Hathazari"
+      ]
+    },
+    {
+      "name": "Khulna",
+      "delivery_charge": 70,
+      "sort_order": 3,
+      "thanas": [
+        "Sonadanga",
+        "Khalishpur",
+        "Daulatpur",
+        "Dumuria"
+      ]
+    },
+    {
+      "name": "Rajshahi",
+      "delivery_charge": 70,
+      "sort_order": 4,
+      "thanas": [
+        "Boalia",
+        "Motihar",
+        "Paba",
+        "Godagari"
+      ]
+    },
+    {
+      "name": "Sylhet",
+      "delivery_charge": 70,
+      "sort_order": 5,
+      "thanas": [
+        "Sylhet Sadar",
+        "Beanibazar",
+        "Golapganj"
+      ]
+    },
+    {
+      "name": "Barishal",
+      "delivery_charge": 70,
+      "sort_order": 6,
+      "thanas": []
+    },
+    {
+      "name": "Rangpur",
+      "delivery_charge": 70,
+      "sort_order": 7,
+      "thanas": []
+    },
+    {
+      "name": "Mymensingh",
+      "delivery_charge": 70,
+      "sort_order": 8,
+      "thanas": []
+    },
+    {
+      "name": "Cumilla",
+      "delivery_charge": 70,
+      "sort_order": 9,
+      "thanas": []
+    },
+    {
+      "name": "Narayanganj",
+      "delivery_charge": 70,
+      "sort_order": 10,
+      "thanas": []
+    },
+    {
+      "name": "Gazipur",
+      "delivery_charge": 70,
+      "sort_order": 11,
+      "thanas": [
+        "Gazipur Sadar",
+        "Tongi",
+        "Kaliakair"
+      ]
+    },
+    {
+      "name": "Cox's Bazar",
+      "delivery_charge": 70,
+      "sort_order": 12,
+      "thanas": []
+    },
+    {
+      "name": "Bogura",
+      "delivery_charge": 70,
+      "sort_order": 13,
+      "thanas": []
+    },
+    {
+      "name": "Jashore",
+      "delivery_charge": 70,
+      "sort_order": 14,
+      "thanas": []
+    },
+    {
+      "name": "Tangail",
+      "delivery_charge": 70,
+      "sort_order": 15,
+      "thanas": []
+    },
+    {
+      "name": "Sirajganj",
+      "delivery_charge": 70,
+      "sort_order": 16,
+      "thanas": []
+    },
+    {
+      "name": "Dinajpur",
+      "delivery_charge": 70,
+      "sort_order": 17,
+      "thanas": []
+    },
+    {
+      "name": "Kushtia",
+      "delivery_charge": 70,
+      "sort_order": 18,
+      "thanas": []
+    },
+    {
+      "name": "Noakhali",
+      "delivery_charge": 70,
+      "sort_order": 19,
+      "thanas": []
+    },
+    {
+      "name": "Brahmanbaria",
+      "delivery_charge": 70,
+      "sort_order": 20,
+      "thanas": []
+    }
+  ],
+  "testimonials": [
+    {
+      "customer_name": "Rahim Uddin",
+      "location": "Dhaka",
+      "stars": 5,
+      "quote": "The mustard oil smelled like the one from our village mill. Delivery came in two days and the bottle was sealed properly.",
+      "avatar_path": "testimonials/avatar-1.jpg",
+      "sort_order": 1
+    },
+    {
+      "customer_name": "Farhana Akter",
+      "location": "Chattogram",
+      "stars": 5,
+      "quote": "I order honey and dates every month now. Prices are clear and the pack sizes make it easy to plan.",
+      "avatar_path": "testimonials/avatar-2.jpg",
+      "sort_order": 2
+    },
+    {
+      "customer_name": "Tanvir Hasan",
+      "location": "Sylhet",
+      "stars": 5,
+      "quote": "Cash on delivery worked without any hassle, and the ghee tasted fresh, not stale.",
+      "avatar_path": "testimonials/avatar-3.jpg",
+      "sort_order": 3
+    },
+    {
+      "customer_name": "Nusrat Jahan",
+      "location": "Khulna",
+      "stars": 5,
+      "quote": "The spice combo saved me a market trip. Everything was labelled and neatly packed.",
+      "avatar_path": "testimonials/avatar-4.jpg",
+      "sort_order": 4
+    },
+    {
+      "customer_name": "Abdul Karim",
+      "location": "Rajshahi",
+      "stars": 5,
+      "quote": "Pre-ordered gurr for winter. They called before dispatch and the quality was worth the wait.",
+      "avatar_path": "testimonials/avatar-5.jpg",
+      "sort_order": 5
+    }
+  ],
+  "pages": [
+    {
+      "slug": "about-us",
+      "title": "About Us",
+      "footer_column": "information",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    },
+    {
+      "slug": "contact-us",
+      "title": "Contact Us",
+      "footer_column": "information",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    },
+    {
+      "slug": "company-information",
+      "title": "Company Information",
+      "footer_column": "information",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    },
+    {
+      "slug": "stories",
+      "title": "Our Stories",
+      "footer_column": "information",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    },
+    {
+      "slug": "terms-conditions",
+      "title": "Terms & Conditions",
+      "footer_column": "information",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    },
+    {
+      "slug": "privacy-policy",
+      "title": "Privacy Policy",
+      "footer_column": "information",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    },
+    {
+      "slug": "careers",
+      "title": "Careers",
+      "footer_column": "information",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    },
+    {
+      "slug": "support-center",
+      "title": "Support Center",
+      "footer_column": "support",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    },
+    {
+      "slug": "how-to-order",
+      "title": "How to Order",
+      "footer_column": "support",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    },
+    {
+      "slug": "payment",
+      "title": "Payment",
+      "footer_column": "support",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    },
+    {
+      "slug": "shipping",
+      "title": "Shipping",
+      "footer_column": "support",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    },
+    {
+      "slug": "faq",
+      "title": "FAQ",
+      "footer_column": "support",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    },
+    {
+      "slug": "happy-return",
+      "title": "Happy Return",
+      "footer_column": "consumer_policy",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    },
+    {
+      "slug": "refund-policy",
+      "title": "Refund Policy",
+      "footer_column": "consumer_policy",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    },
+    {
+      "slug": "exchange",
+      "title": "Exchange",
+      "footer_column": "consumer_policy",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    },
+    {
+      "slug": "cancellation",
+      "title": "Cancellation",
+      "footer_column": "consumer_policy",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    },
+    {
+      "slug": "pre-order",
+      "title": "Pre-Order",
+      "footer_column": "consumer_policy",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    },
+    {
+      "slug": "extra-discount",
+      "title": "Extra Discount",
+      "footer_column": "consumer_policy",
+      "body_html": null,
+      "note": "Content written in Part 8; FAQ must not ship empty"
+    }
+  ],
+  "coupons": [
+    {
+      "code": "WELCOME10",
+      "discount_type": "percent",
+      "discount_value": 10,
+      "min_subtotal": 1000,
+      "max_discount": 300
+    },
+    {
+      "code": "FREEDEL",
+      "discount_type": "free_delivery",
+      "discount_value": 0,
+      "min_subtotal": 2500
+    }
+  ]
+}
