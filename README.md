@@ -12,11 +12,9 @@
 Storefront is hosted on Vercel, the API and Postgres database on Render (`render.yaml`).
 The free Render plan sleeps after 15 minutes idle, so the first visit after that can take ~30 seconds.
 
-A Bangladesh natural-food e-commerce store built from the frontend architecture
-audit in `../your_files/ghorerbazar-architecture/` (`architecture.md`,
-`build-parts.md`). Same layout, colours, components and business rules as the
-reference store; **original demo brand, copy and artwork** — no third-party
-photos, logo or text. Replace the brand and images with your own before launch.
+A Bangladesh natural-food e-commerce store: storefront, cart, cash-on-delivery
+checkout, customer accounts and an admin panel. Brand, copy and artwork are
+original demo content. Replace the brand and images with your own before launch.
 
 ## Stack
 
