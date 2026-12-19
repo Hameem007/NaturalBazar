@@ -1,5 +1,17 @@
 # Natural Bazar — full store (Parts 1–8)
 
+## Live
+
+| | Link |
+|---|---|
+| Storefront | https://natural-bazar.vercel.app |
+| Admin panel | https://natural-bazar.vercel.app/admin |
+| API | https://natural-bazar-api.onrender.com |
+| API docs | https://natural-bazar-api.onrender.com/docs |
+
+Storefront is hosted on Vercel, the API and Postgres database on Render (`render.yaml`).
+The free Render plan sleeps after 15 minutes idle, so the first visit after that can take ~30 seconds.
+
 A Bangladesh natural-food e-commerce store built from the frontend architecture
 audit in `../your_files/ghorerbazar-architecture/` (`architecture.md`,
 `build-parts.md`). Same layout, colours, components and business rules as the
