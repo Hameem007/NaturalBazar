@@ -1,6 +1,6 @@
 {
   "meta": {
-    "rule": "One manifest; components never hard-code pictures. Replace files to rebrand. Do not copy or hotlink ghorerbazar.com photos, logo, banners or copy.",
+    "rule": "One manifest; components never hard-code pictures. Replace files to rebrand. Use only your own or licensed photos, logos, banners and copy.",
     "base_path": "images/"
   },
   "slots": {
