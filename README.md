@@ -141,3 +141,7 @@ into `frontend/public/` at those paths and flip `USE_PHOTOS` in `src/lib/images.
 1 Foundation ✓ · 2 Shell ✓ · 3 Homepage ✓ · 4 Catalog ✓ · 5 Product/Combo ✓ ·
 6 Cart/Checkout ✓ · 7 Auth/Account ✓ · 8 Admin/Settings/SEO ✓
 Details and honest gaps: `MORNING_REPORT.md`
+
+## License
+
+MIT. See [LICENSE](LICENSE). Free to use, change and sell; keep the copyright notice.
