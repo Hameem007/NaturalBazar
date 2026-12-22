@@ -170,6 +170,18 @@ def track(order_number: str, db: Session = Depends(get_db)):
         raise HTTPException(404, "No order found with that number")
     steps = ["pending", "confirmed", "processing", "shipped", "delivered"]
     idx = steps.index(o.status) if o.status in steps else -1
-    return {**sz.order(o), "timeline": [{"status": s, "label": s.replace("_", " ").title(),
+    d = sz.order(o)
+    # Anyone with the order number can call this, and numbers are guessable
+    # (date + 6 digits), so never return the street address, email or full phone.
+    # The signed-in owner gets the full order from /me/orders/{number}.
+    s = d["shipping"]
+    phone = (s.get("phone") or "").strip()
+    d["shipping"] = {"full_name": (s.get("full_name") or "").split(" ")[0] or None,
+                     "phone": f"{phone[:-8]}{'•' * 5}{phone[-3:]}" if len(phone) >= 8 else None,
+                     "email": None, "address": None,
+                     "district": s.get("district"), "thana": s.get("thana")}
+    if d.get("payment"):
+        d["payment"] = {**d["payment"], "payer_phone": None, "trxid": None}
+    return {**d, "timeline": [{"status": s, "label": s.replace("_", " ").title(),
                                          "done": idx >= i, "current": idx == i}
                                         for i, s in enumerate(steps)]}

@@ -119,7 +119,7 @@ export function Orders() {
         <FilterPills value={filter} options={ORDER_STATUSES} onChange={setFilter} />
         <input className="input mb-3 max-w-[340px]" placeholder="Search order no., name, phone, district…" value={query} onChange={e => setQuery(e.target.value)} aria-label="Search orders" />
         {shown.length === 0 ? <div className="card"><EmptyState title="No orders here" message={rows.length ? "Nothing matches this filter." : "Orders placed in the storefront appear here instantly."} /></div> : (
-          <div className={tableWrap}><table className="w-full min-w-[760px] border-collapse">
+          <div className={tableWrap}><table className="w-full min-w-[700px] border-collapse">
             <thead className="bg-band"><tr>{["Order", "Customer", "Items", "Total", "Paid / due", "Payment", "Status", ""].map((h, i) => <th key={i} className={thCls}>{h}</th>)}</tr></thead>
             <tbody>
               {shown.map(o => {
@@ -260,12 +260,13 @@ function Moderation({ kind }: { kind: "reviews" | "tickets" }) {
                     <p className="mt-0.5 text-[12.5px] text-muted">
                       {r.name ?? r.customer_name ?? "Customer"} · {prettyDate(r.created_at)}
                       {isReview && r.is_recommended !== undefined && r.is_recommended !== null ? ` · ${r.is_recommended ? "recommends it" : "does not recommend"}` : ""}
-                      {!isReview && r.order_id ? ` · order #${r.order_id}` : ""}
+                      {!isReview && (r.order_number || r.order_id) ? ` · order ${r.order_number ?? `#${r.order_id}`}` : ""}
                     </p>
                   </div>
                   <StatusPill value={r.status} />
                 </div>
                 <p className="mt-2.5 max-w-3xl leading-relaxed text-body">{r.body}</p>
+                {!isReview && <TicketReply ticket={r} onSaved={reload} />}
                 <div className="mt-3.5 flex flex-wrap gap-2 border-t border-line pt-3.5">
                   {isReview ? (<>
                     {r.status !== "approved" && <Button variant="green" disabled={busy} onClick={() => patch(r, "approved")}>Approve</Button>}
@@ -284,5 +285,35 @@ function Moderation({ kind }: { kind: "reviews" | "tickets" }) {
     </div>
   );
 }
+/** Staff reply shown to the customer on their Support Tickets page. */
+function TicketReply({ ticket, onSaved }: { ticket: Row; onSaved: () => Promise<void> | void }) {
+  const { toast } = useStore();
+  const [text, setText] = useState<string>(ticket.admin_reply ?? "");
+  const [saving, setSaving] = useState(false);
+  const changed = text.trim() !== (ticket.admin_reply ?? "").trim();
+  async function save() {
+    setSaving(true);
+    try {
+      await apiFetch(`/admin/tickets/${ticket.id}`, { method: "PATCH", body: { reply: text } });
+      toast(text.trim() ? "Reply sent to the customer" : "Reply removed");
+      await onSaved();
+    } catch (e) { toast(e instanceof Error ? e.message : "Could not save the reply.", "error"); }
+    finally { setSaving(false); }
+  }
+  return (
+    <div className="mt-3 max-w-3xl">
+      <label className="mb-1 block text-[12.5px] font-semibold text-ink" htmlFor={`reply-${ticket.id}`}>
+        Reply to customer{ticket.replied_at ? <span className="font-normal text-muted"> · last sent {prettyDate(ticket.replied_at)}</span> : null}
+      </label>
+      <textarea id={`reply-${ticket.id}`} rows={3} value={text} onChange={e => setText(e.target.value)}
+        placeholder="The customer sees this on their Support Tickets page."
+        className="w-full rounded-lg border border-line bg-white px-3 py-2 text-sm text-ink outline-none focus:border-primary" />
+      <div className="mt-2">
+        <Button variant="primary" disabled={saving || !changed} onClick={save}>{saving ? "Saving…" : ticket.admin_reply ? "Update reply" : "Send reply"}</Button>
+      </div>
+    </div>
+  );
+}
+
 export const Reviews = () => <Moderation kind="reviews" />;
 export const Tickets = () => <Moderation kind="tickets" />;

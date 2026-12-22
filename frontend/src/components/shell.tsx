@@ -2,7 +2,7 @@
 /** Part 2 store shell: header + autocomplete, dark-green sticky nav (14), footer (5 col),
  *  floating cart / chat / back-to-top, mobile drawer + bottom bar. */
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { useStore } from "@/context/StoreContext";
 import { suggest } from "@/lib/api";
@@ -148,7 +148,7 @@ export function Nav() {
         {NAV_ITEMS.map(i => (
           <span key={i.label} className="group relative">
             <a href={i.href} {...(i.external ? { target: "_blank", rel: "noreferrer" } : {})}
-              className="flex h-12 items-center gap-0.5 whitespace-nowrap px-1.5 text-[13px] font-semibold text-white/95 transition hover:bg-brand-2 hover:text-white xl:px-2.5 xl:text-[14.5px]">
+              className="flex h-12 items-center gap-0.5 whitespace-nowrap px-1 text-[13px] font-semibold text-white/95 transition hover:bg-brand-2 hover:text-white xl:px-2.5 xl:text-[14.5px]">
               {i.label}{i.children && <Icon name="chevron" size={13} className="opacity-70" />}{i.external && <span className="text-[10px] opacity-70">↗</span>}
             </a>
             <span className="absolute inset-x-2 bottom-0 h-[3px] origin-left scale-x-0 rounded-full bg-primary transition group-hover:scale-x-100" />
@@ -216,6 +216,7 @@ export function Footer() {
 
 export function FloatingElements() {
   const { count, total, openCart } = useStore();
+  const pathname = usePathname();
   const [top, setTop] = useState(false); const [chat, setChat] = useState(false);
   const [msgs, setMsgs] = useState<{ from: "us" | "you"; text: string }[]>([
     { from: "us", text: "আসসালামু আলাইকুম! How can we help you today?" }]);
@@ -230,6 +231,8 @@ export function FloatingElements() {
       { from: "us", text: `Thanks for writing! This is a demo chat — for a real reply call ${STORE.phone} or message us on WhatsApp.` }]);
     setDraft("");
   };
+  // Shopper widgets only get in the way of admin tables (they covered the orders "Details" column).
+  if (pathname?.startsWith("/admin")) return null;
   return (<>
     <button onClick={openCart} aria-label={`Open cart, ${count} items`}
       className="fixed right-0 top-1/2 z-[60] hidden -translate-y-1/2 cursor-pointer flex-col items-center gap-1 rounded-l-card bg-brand px-2.5 py-3 text-white shadow-pop transition hover:bg-brand-2 md:flex">

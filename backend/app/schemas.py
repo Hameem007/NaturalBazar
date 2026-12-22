@@ -41,7 +41,7 @@ class RegisterIn(BaseModel):
     full_name: str
     email: str | None = None
     phone: str | None = None
-    password: str = Field(min_length=6)
+    password: str = Field(min_length=8)  # matches the register form's rule
 
 class LoginIn(BaseModel):
     identifier: str

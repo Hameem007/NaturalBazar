@@ -111,8 +111,8 @@ export function Cell({ k, v }: { k: string; v: any }) {
 }
 
 export const tableWrap = "card overflow-x-auto";
-export const thCls = "whitespace-nowrap px-3.5 py-3 text-left text-[11px] font-bold uppercase tracking-[0.06em] text-muted";
-export const tdCls = "px-3.5 py-2.5 align-top text-[13px] text-body";
+export const thCls = "whitespace-nowrap px-2.5 py-3 text-left text-[11px] font-bold uppercase tracking-[0.06em] text-muted xl:px-3.5";
+export const tdCls = "px-2.5 py-2.5 align-top text-[13px] text-body xl:px-3.5";
 export const rowCls = "border-t border-line hover:bg-cream/60";
 
 export function FilterPills({ value, options, onChange }: { value: string; options: string[]; onChange: (v: string) => void }) {

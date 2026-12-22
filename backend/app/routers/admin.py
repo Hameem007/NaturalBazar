@@ -5,6 +5,7 @@ Generic CRUD for catalog/CMS resources (accepts column fields plus friendly
 review moderation, tickets, and settings with masked secrets.
 """
 import json
+from datetime import datetime
 from typing import Any
 
 from fastapi import APIRouter, Body, Depends, HTTPException
@@ -57,6 +58,31 @@ def resolve_slugs(db, model, data: dict):
     return {k: v for k, v in data.items() if k in cols}, special
 
 
+FRIENDLY = {"category_id": "category_slug", "subcategory_id": "subcategory_slug", "brand_id": "brand_slug",
+            "product_group_id": "product_group_slug", "parent_id": "parent_slug"}
+
+
+def check_required(model, fields: dict, creating: bool):
+    """422 with the field names, instead of a database NOT NULL crash."""
+    missing = []
+    for col in list(model.__table__.columns):
+        if col.primary_key or col.nullable or col.name in ("created_at", "updated_at"):
+            continue
+        has_default = col.default is not None or col.server_default is not None
+        if col.name in fields:
+            v = fields[col.name]
+            if v is None or (isinstance(v, str) and not v.strip()):
+                if has_default:
+                    del fields[col.name]  # blank optional box (e.g. sort order): keep the default / old value
+                else:
+                    missing.append(col.name)
+        elif creating and not has_default:
+            missing.append(col.name)
+    if missing:
+        names = ", ".join(FRIENDLY.get(m, m) for m in missing)
+        raise HTTPException(422, f"Please fill in: {names}.")
+
+
 def apply_special(db, obj, special):
     if isinstance(obj, Product):
         if "flags" in special:
@@ -107,6 +133,13 @@ def update_order(order_id: int, data: dict = Body(...), db: Session = Depends(ge
         if data["status"] not in ORDER_STATUSES:
             raise HTTPException(400, f"Status must be one of {ORDER_STATUSES}")
         o.status = data["status"]
+        # Delivered means the rider collected whatever was still owed (COD, or the
+        # rest after a bKash advance), unless staff record a figure themselves.
+        if o.status == "delivered" and o.payments and "amount_paid" not in data:
+            p = o.payments[0]
+            if float(p.amount_paid or 0) < float(o.total):
+                p.amount_paid = o.total
+                p.status = "paid"
     if o.payments and ("payment_status" in data or "amount_paid" in data):
         p = o.payments[0]
         if "amount_paid" in data:
@@ -161,8 +194,16 @@ def update_ticket(ticket_id: int, data: dict = Body(...), db: Session = Depends(
     t = db.get(SupportTicket, ticket_id)
     if not t:
         raise HTTPException(404, "Ticket not found")
-    if data.get("status") in ("open", "in_progress", "resolved", "closed"):
+    if "status" in data and data["status"] not in ("open", "in_progress", "resolved", "closed"):
+        raise HTTPException(400, "Status must be one of open, in_progress, resolved, closed")
+    if data.get("status"):
         t.status = data["status"]
+    if "reply" in data:
+        reply = (data.get("reply") or "").strip()
+        t.admin_reply = reply or None
+        t.replied_at = datetime.utcnow() if reply else None
+        if reply and t.status == "open" and "status" not in data:
+            t.status = "in_progress"
     db.commit()
     return ticket_dict(t)
 
@@ -221,6 +262,7 @@ def create_resource(resource: str, data: dict[str, Any] = Body(...), db: Session
         raise HTTPException(404, f"Unknown resource: {resource}")
     model, ser = RESOURCES[resource]
     fields, special = resolve_slugs(db, model, dict(data))
+    check_required(model, fields, creating=True)
     obj = model(**fields)
     db.add(obj)
     db.flush()
@@ -240,6 +282,7 @@ def update_resource(resource: str, item_id: int, data: dict[str, Any] = Body(...
     if not obj:
         raise HTTPException(404, "Not found")
     fields, special = resolve_slugs(db, model, dict(data))
+    check_required(model, fields, creating=False)
     for k, v in fields.items():
         setattr(obj, k, v)
     apply_special(db, obj, special)

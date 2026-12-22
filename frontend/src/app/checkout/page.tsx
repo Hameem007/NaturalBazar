@@ -49,6 +49,8 @@ export default function CheckoutPage() {
   const [terms, setTerms] = useState(false); // proper required checkbox, not pre-checked
   const [error, setError] = useState("");
   const [placing, setPlacing] = useState(false);
+  /** Set once the order exists, so the emptied cart shows "opening your order" instead of the empty-cart screen. */
+  const [placed, setPlaced] = useState(false);
   const prefilled = useRef(false);
   const set = (k: keyof typeof form) => (v: string) => setForm(f => ({ ...f, [k]: v }));
 
@@ -171,14 +173,21 @@ export default function CheckoutPage() {
       });
       if (!order?.order_number) throw new Error("The server did not return an order number. Please check Track Order or call us before ordering again.");
       try { sessionStorage.setItem("nb_last_order", JSON.stringify(order)); } catch { /* confirmation refetches */ }
-      clearCart();
+      setPlaced(true);
       router.push(`/order-confirmation/${encodeURIComponent(order.order_number)}`);
+      clearCart();
     } catch (err) {
       fail(errMsg(err, "Could not place the order. Please make sure the backend is running and try again."));
     } finally { setPlacing(false); }
   }
 
   if (!hydrated) return <div className="wrap section"><Skeleton className="h-96" /></div>;
+  if (placed) return (
+    <div className="wrap section" role="status" aria-live="polite">
+      <p className="mb-4 text-center font-semibold text-ink">Order placed — opening your confirmation…</p>
+      <Skeleton className="mx-auto h-96 max-w-3xl" />
+    </div>
+  );
   if (!cart.length) return (
     <div className="bg-checkout"><div className="wrap section">
       <Breadcrumb items={[{ label: "Checkout" }]} />

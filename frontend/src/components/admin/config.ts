@@ -123,7 +123,7 @@ export const RESOURCES: ResourceDef[] = [
     fields: [
       { key: "placement", type: "select", required: true, options: ["hero", "hero_side", "home_full_width"] },
       { key: "title" }, { key: "title_bn", label: "Title (Bangla)" },
-      { key: "image_path", label: "Image path" }, { key: "mobile_image_path", label: "Mobile image path" },
+      { key: "image_path", label: "Image path", required: true }, { key: "mobile_image_path", label: "Mobile image path" },
       { key: "link_url", label: "Link URL", placeholder: "/collections/honey" },
       sort, active,
     ] },

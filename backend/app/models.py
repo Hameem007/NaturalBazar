@@ -411,7 +411,10 @@ class SupportTicket(Base, TS):
     subject: Mapped[str] = mapped_column(String(300))
     body: Mapped[str | None] = mapped_column(Text)
     status: Mapped[str] = mapped_column(String(20), default="open")
+    admin_reply: Mapped[str | None] = mapped_column(Text)
+    replied_at: Mapped[datetime | None] = mapped_column(DateTime)
     customer = relationship("Customer")
+    order = relationship("Order")
 
 
 class Setting(Base):

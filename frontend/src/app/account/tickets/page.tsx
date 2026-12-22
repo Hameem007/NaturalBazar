@@ -12,6 +12,7 @@ import { prettyDate } from "@/lib/format";
 interface Ticket {
   id?: number; ticket_number?: string; subject: string; body?: string | null;
   status?: string; order_id?: number | null; order_number?: string | null; created_at?: string | null;
+  admin_reply?: string | null; replied_at?: string | null;
 }
 const TOPICS = ["Delivery problem", "Damaged or wrong item", "Payment / bKash advance",
   "Return or refund", "Product question", "Something else"];
@@ -111,6 +112,14 @@ export default function TicketsPage() {
                   </div>
                   {t.order_number && <p className="mt-1 text-xs text-muted">Order {t.order_number}</p>}
                   {t.body && <p className="mt-1.5 whitespace-pre-wrap text-sm text-body">{t.body}</p>}
+                  {t.admin_reply && (
+                    <div className="mt-2.5 rounded-lg border-l-4 border-primary bg-cream px-3.5 py-2.5">
+                      <p className="text-xs font-bold text-primary">
+                        Natural Bazar replied{t.replied_at ? ` · ${prettyDate(t.replied_at)}` : ""}
+                      </p>
+                      <p className="mt-1 whitespace-pre-wrap text-sm text-body">{t.admin_reply}</p>
+                    </div>
+                  )}
                 </li>
               ))}
             </ul>

@@ -30,6 +30,8 @@ def update_me(data: ProfileIn, db: Session = Depends(get_db), user: Customer = D
     if data.phone:
         user.phone = norm_phone(data.phone)
     if data.password:
+        if len(data.password) < 8:
+            raise HTTPException(400, "Use a password of at least 8 characters.")
         if user.password_hash and not verify_password(data.current_password or "", user.password_hash):
             raise HTTPException(400, "Current password is wrong")
         user.password_hash = hash_password(data.password)
@@ -98,6 +100,24 @@ def add_address(data: AddressIn, db: Session = Depends(get_db), user: Customer =
     return addr(a)
 
 
+@router.patch("/addresses/{address_id}")
+def update_address(address_id: int, data: AddressIn, db: Session = Depends(get_db),
+                   user: Customer = Depends(current_customer)):
+    a = db.scalar(select(Address).where(Address.id == address_id, Address.customer_id == user.id))
+    if not a:
+        raise HTTPException(404, "Address not found")
+    if data.is_default:
+        for other in db.scalars(select(Address).where(Address.customer_id == user.id, Address.id != a.id)):
+            other.is_default = False
+    d = db.scalar(select(District).where(District.name == data.district)) if data.district else None
+    a.full_name, a.phone, a.email = data.full_name, data.phone, data.email
+    a.address_line = data.address_line or data.address or ""
+    a.district_id, a.district_name, a.thana_name = (d.id if d else None), data.district, data.thana
+    a.is_default = data.is_default
+    db.commit()
+    return addr(a)
+
+
 @router.delete("/addresses/{address_id}")
 def delete_address(address_id: int, db: Session = Depends(get_db), user: Customer = Depends(current_customer)):
     a = db.scalar(select(Address).where(Address.id == address_id, Address.customer_id == user.id))
@@ -147,7 +167,10 @@ def remove_wishlist(slug: str, db: Session = Depends(get_db), user: Customer = D
 def ticket(t):
     return {"id": t.id, "ticket_number": t.ticket_number, "subject": t.subject, "body": t.body,
             "status": t.status, "order_id": t.order_id, "customer_id": t.customer_id,
+            "order_number": t.order.order_number if t.order else None,
             "customer_name": t.customer.full_name if t.customer else None,
+            "admin_reply": t.admin_reply,
+            "replied_at": t.replied_at.isoformat() if t.replied_at else None,
             "created_at": t.created_at.isoformat() if t.created_at else None}
 
 
